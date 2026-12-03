@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'config/constants.dart';
@@ -29,22 +28,10 @@ class GstCbtApp extends StatefulWidget {
 }
 
 class _GstCbtAppState extends State<GstCbtApp> with WidgetsBindingObserver {
-  Timer? _themeTimer;
-
-  /// Light theme during daytime (06:00–17:59) and dark theme at night,
-  /// based on the device's local time zone.
-  bool _isDarkByLocalTime() {
-    final hour = DateTime.now().hour;
-    return hour < 6 || hour >= 18;
-  }
-
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    _themeTimer = Timer.periodic(const Duration(minutes: 1), (_) {
-      if (mounted) setState(() {});
-    });
     Future.delayed(const Duration(seconds: 2), () {
       if (mounted) AdService.instance.handleAppOpened();
     });
@@ -53,7 +40,6 @@ class _GstCbtAppState extends State<GstCbtApp> with WidgetsBindingObserver {
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
-    _themeTimer?.cancel();
     super.dispose();
   }
 
@@ -75,8 +61,8 @@ class _GstCbtAppState extends State<GstCbtApp> with WidgetsBindingObserver {
         ChangeNotifierProvider(create: (_) => QuizProvider()),
       ],
       child: Consumer<SettingsProvider>(
-        builder: (context, _, __) {
-          final isDarkMode = _isDarkByLocalTime();
+        builder: (context, settingsProvider, _) {
+          final isDarkMode = settingsProvider.settings.isDarkMode;
           AppColors.isDark = isDarkMode;
           return MaterialApp(
             title: AppConstants.appName,
