@@ -1,6 +1,7 @@
-﻿import 'dart:async';
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'config/constants.dart';
 import 'config/theme.dart';
 import 'config/routes.dart';
 import 'providers/profile_provider.dart';
@@ -78,7 +79,7 @@ class _GstCbtAppState extends State<GstCbtApp> with WidgetsBindingObserver {
           final isDarkMode = _isDarkByLocalTime();
           AppColors.isDark = isDarkMode;
           return MaterialApp(
-            title: 'CBT',
+            title: AppConstants.appName,
             debugShowCheckedModeBanner: false,
             theme: AppTheme.lightTheme,
             darkTheme: AppTheme.darkTheme,

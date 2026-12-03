@@ -1,0 +1,397 @@
+{
+  "course_id": "bio101",
+  "course_name": "General Biology",
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "bio101_001",
+      "text": "Biology is the scientific study of:",
+      "options": [
+        "Rocks and minerals",
+        "Living things and life",
+        "Weather and climate",
+        "Numbers and equations"
+      ],
+      "correct_index": 1,
+      "explanation": "Biology comes from the Greek 'bios' (life) and 'logos' (study); it is the branch of science dealing with living organisms.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_002",
+      "text": "Which of the following is NOT a characteristic of living things?",
+      "options": [
+        "Respiration",
+        "Excretion",
+        "Rusting",
+        "Reproduction"
+      ],
+      "correct_index": 2,
+      "explanation": "Respiration, excretion and reproduction are life processes (MRS GREN). Rusting is a chemical (non-living) process.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_003",
+      "text": "Who is credited with discovering the cell in 1665?",
+      "options": [
+        "Louis Pasteur",
+        "Robert Hooke",
+        "Charles Darwin",
+        "Gregor Mendel"
+      ],
+      "correct_index": 1,
+      "explanation": "Robert Hooke observed cork cells under a primitive microscope in 1665 and coined the term 'cell'.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_004",
+      "text": "The organelle known as the 'powerhouse of the cell' is the:",
+      "options": [
+        "Ribosome",
+        "Nucleus",
+        "Mitochondrion",
+        "Golgi body"
+      ],
+      "correct_index": 2,
+      "explanation": "Mitochondria produce ATP (energy) through aerobic respiration, earning them the title powerhouse of the cell.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_005",
+      "text": "Proteins are synthesized at the:",
+      "options": [
+        "Lysosome",
+        "Ribosome",
+        "Vacuole",
+        "Cell wall"
+      ],
+      "correct_index": 1,
+      "explanation": "Ribosomes (free or on rough ER) translate mRNA into polypeptide chains — the site of protein synthesis.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_006",
+      "text": "The control centre of the cell, which contains the genetic material, is the:",
+      "options": [
+        "Cytoplasm",
+        "Cell membrane",
+        "Nucleus",
+        "Mitochondrion"
+      ],
+      "correct_index": 2,
+      "explanation": "The nucleus stores DNA and controls all cellular activities such as growth, metabolism and reproduction.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_007",
+      "text": "Which structure is found in plant cells but NOT in animal cells?",
+      "options": [
+        "Cell membrane",
+        "Cell wall",
+        "Nucleus",
+        "Cytoplasm"
+      ],
+      "correct_index": 1,
+      "explanation": "Plant cells have a rigid cellulose cell wall (plus chloroplasts and a large vacuole); animal cells do not.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_008",
+      "text": "The cell wall of plants is mainly made up of:",
+      "options": [
+        "Protein",
+        "Cellulose",
+        "Chitin",
+        "Lipid"
+      ],
+      "correct_index": 1,
+      "explanation": "Plant cell walls are composed mainly of cellulose, a complex carbohydrate that gives rigidity and protection.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_009",
+      "text": "The movement of water molecules from a region of higher water concentration to lower water concentration through a semi-permeable membrane is called:",
+      "options": [
+        "Diffusion",
+        "Osmosis",
+        "Active transport",
+        "Transpiration"
+      ],
+      "correct_index": 1,
+      "explanation": "Osmosis is the diffusion of water across a semi-permeable membrane from dilute to concentrated solution.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_010",
+      "text": "When a red blood cell is placed in a hypotonic solution, it will:",
+      "options": [
+        "Shrink",
+        "Swell and burst",
+        "Remain the same",
+        "Disappear"
+      ],
+      "correct_index": 1,
+      "explanation": "In a hypotonic solution water moves INTO the cell by osmosis, causing animal cells to swell and possibly lyse (burst).",
+      "difficulty": 3
+    },
+    {
+      "id": "bio101_011",
+      "text": "Enzymes are best described as:",
+      "options": [
+        "Lipid molecules",
+        "Biological catalysts (proteins)",
+        "Carbohydrates",
+        "Inorganic salts"
+      ],
+      "correct_index": 1,
+      "explanation": "Enzymes are protein biological catalysts that speed up reactions by lowering activation energy without being used up.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_012",
+      "text": "Which of the following is the test for starch?",
+      "options": [
+        "Benedict's solution",
+        "Iodine solution",
+        "Biuret reagent",
+        "Emulsion test"
+      ],
+      "correct_index": 1,
+      "explanation": "Iodine solution turns blue-black in presence of starch. Benedict's tests reducing sugars, Biuret tests proteins.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_013",
+      "text": "The building blocks (monomers) of proteins are:",
+      "options": [
+        "Glucose",
+        "Fatty acids",
+        "Amino acids",
+        "Nucleotides"
+      ],
+      "correct_index": 2,
+      "explanation": "Proteins are polymers of amino acids joined by peptide bonds.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_014",
+      "text": "Which of the following is a function of lipids in living organisms?",
+      "options": [
+        "Carrying genetic information",
+        "Long-term energy storage",
+        "Speeding up reactions",
+        "Forming cell walls"
+      ],
+      "correct_index": 1,
+      "explanation": "Lipids store energy in a concentrated form, insulate the body and form cell membranes (phospholipids).",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_015",
+      "text": "The energy currency of the cell is:",
+      "options": [
+        "DNA",
+        "ATP",
+        "Glucose",
+        "ADP"
+      ],
+      "correct_index": 1,
+      "explanation": "ATP (adenosine triphosphate) stores and releases energy in usable form for cellular activities.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_016",
+      "text": "Photosynthesis takes place in the:",
+      "options": [
+        "Mitochondria",
+        "Chloroplast",
+        "Nucleus",
+        "Ribosome"
+      ],
+      "correct_index": 1,
+      "explanation": "Chloroplasts contain chlorophyll and the enzymes needed for photosynthesis; they are found in plant green cells.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_017",
+      "text": "Which gas is released into the atmosphere during photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "correct_index": 2,
+      "explanation": "Photosynthesis: carbon dioxide + water → glucose + oxygen (in presence of light and chlorophyll). Oxygen is the by-product.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_018",
+      "text": "The word equation for aerobic respiration is:",
+      "options": [
+        "Glucose → lactic acid + energy",
+        "Glucose + oxygen → carbon dioxide + water + energy",
+        "Carbon dioxide + water → glucose + oxygen",
+        "Glucose → ethanol + oxygen"
+      ],
+      "correct_index": 1,
+      "explanation": "Aerobic respiration fully oxidizes glucose using oxygen, releasing CO2, water and a large amount of ATP energy.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_019",
+      "text": "Respiration without oxygen is called:",
+      "options": [
+        "Aerobic respiration",
+        "Anaerobic respiration",
+        "Photosynthesis",
+        "Chemiosmosis"
+      ],
+      "correct_index": 1,
+      "explanation": "Anaerobic respiration occurs without oxygen; in muscles it produces lactic acid, and in yeast it produces ethanol and CO2.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_020",
+      "text": "The main site of aerobic respiration in cells is the:",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Golgi apparatus",
+        "Lysosome"
+      ],
+      "correct_index": 1,
+      "explanation": "Mitochondria carry out the Krebs cycle and electron transport chain — the stages that release most ATP energy.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_021",
+      "text": "A process of cell division that produces two identical daughter cells with the same number of chromosomes is:",
+      "options": [
+        "Meiosis",
+        "Mitosis",
+        "Binary fission",
+        "Budding"
+      ],
+      "correct_index": 1,
+      "explanation": "Mitosis produces two genetically identical diploid daughter cells — used for growth, repair and asexual reproduction.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_022",
+      "text": "Meiosis produces daughter cells with:",
+      "options": [
+        "The same number of chromosomes as the parent",
+        "Half the number of chromosomes as the parent",
+        "Double the chromosomes",
+        "No chromosomes"
+      ],
+      "correct_index": 1,
+      "explanation": "Meiosis reduces the chromosome number by half, producing four haploid gametes for sexual reproduction.",
+      "difficulty": 3
+    },
+    {
+      "id": "bio101_023",
+      "text": "The shape of the DNA molecule is described as a:",
+      "options": [
+        "Single ring",
+        "Double helix",
+        "Straight chain",
+        "Branching tree"
+      ],
+      "correct_index": 1,
+      "explanation": "DNA (deoxyribonucleic acid) has a double helix structure, discovered by Watson and Crick (1953) using Rosalind Franklin's X-ray data.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_024",
+      "text": "In DNA, adenine (A) always pairs with:",
+      "options": [
+        "Cytosine (C)",
+        "Guanine (G)",
+        "Thymine (T)",
+        "Uracil (U)"
+      ],
+      "correct_index": 2,
+      "explanation": "Complementary base pairing: Adenine–Thymine and Cytosine–Guanine, held by hydrogen bonds.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_025",
+      "text": "A gene is best defined as:",
+      "options": [
+        "A whole chromosome",
+        "A segment of DNA that codes for a protein",
+        "A type of RNA only",
+        "A lipid in the nucleus"
+      ],
+      "correct_index": 1,
+      "explanation": "A gene is a length of DNA that codes for a specific polypeptide/protein; it is the basic unit of heredity.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_026",
+      "text": "The observable physical appearance of an organism (e.g. eye colour) is called its:",
+      "options": [
+        "Genotype",
+        "Phenotype",
+        "Karyotype",
+        "Allele"
+      ],
+      "correct_index": 1,
+      "explanation": "Phenotype is the visible expression of the genotype (genetic makeup) influenced by the environment.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_027",
+      "text": "In a food chain, green plants are described as:",
+      "options": [
+        "Producers",
+        "Primary consumers",
+        "Decomposers",
+        "Secondary consumers"
+      ],
+      "correct_index": 0,
+      "explanation": "Producers (green plants) make their own food by photosynthesis and form the first trophic level of every food chain.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_028",
+      "text": "Organisms that break down dead organic matter are called:",
+      "options": [
+        "Predators",
+        "Parasites",
+        "Decomposers",
+        "Producers"
+      ],
+      "correct_index": 2,
+      "explanation": "Decomposers (bacteria and fungi) recycle nutrients from dead bodies and wastes back into the ecosystem.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_029",
+      "text": "The system of naming organisms using two Latin words (genus + species) is called:",
+      "options": [
+        "Theory of evolution",
+        "Binomial nomenclature",
+        "Classification",
+        "Fossilization"
+      ],
+      "correct_index": 1,
+      "explanation": "Carl Linnaeus introduced binomial nomenclature, e.g. humans = Homo sapiens.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_030",
+      "text": "The correct order of biological organization of multicellular organisms is:",
+      "options": [
+        "Cell → tissue → organ → system → organism",
+        "Tissue → cell → system → organ → organism",
+        "Organ → cell → tissue → organism → system",
+        "Cell → organ → tissue → organism → system"
+      ],
+      "correct_index": 0,
+      "explanation": "Cells form tissues, tissues form organs, organs form systems, and systems make up the complete organism.",
+      "difficulty": 2
+    }
+  ]
+}

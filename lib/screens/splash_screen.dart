@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../config/constants.dart';
 import '../config/theme.dart';
 import '../config/routes.dart';
 import '../providers/profile_provider.dart';
@@ -86,7 +87,7 @@ class _SplashScreenState extends State<SplashScreen> {
                   ),
                   const SizedBox(height: 24.0),
                   Text(
-                    'CBT',
+                    AppConstants.appName,
                     style: TextStyle(
                       color: AppColors.textPrimary,
                       fontSize: 24.0,

@@ -1,3 +1,4 @@
+import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import '../config/theme.dart';
 import '../config/constants.dart';
@@ -12,7 +13,7 @@ class AboutScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.background,
       appBar: AppBar(
-        title: const Text('About CBT', style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.primary)),
+        title: Text('About ${AppConstants.appName}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.primary)),
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),
@@ -57,7 +58,7 @@ class AboutScreen extends StatelessWidget {
             ),
             const SizedBox(height: 8.0),
             Text(
-              'CBT is a specialized computer-based test training platform crafted for Nigerian university undergraduates studying General Studies (GST) courses. It provides complete offline support for taking exam simulations, and analyzing performance metrics over time.',
+              '${AppConstants.appName} is a specialized computer-based test training platform crafted for Nigerian university undergraduates studying General Studies (GST) courses. It provides complete offline support for taking exam simulations, and analyzing performance metrics over time.',
               style: TextStyle(color: AppColors.textSecondary, fontSize: 13.0, height: 1.45),
             ),
             const SizedBox(height: 24.0),
@@ -97,6 +98,28 @@ class AboutScreen extends StatelessWidget {
             Text(
               AppConstants.contactEmail,
               style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.accent, fontSize: 14.0),
+            ),
+            const SizedBox(height: 8.0),
+            GestureDetector(
+              onTap: () async {
+                final uri = Uri.parse('tel:${AppConstants.contactPhoneIntl}');
+                final launched = await launchUrl(uri);
+                if (!launched && context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(content: Text('Call us on ${AppConstants.contactPhone}')),
+                  );
+                }
+              },
+              child: Row(
+                children: [
+                  const Icon(Icons.call_outlined, size: 16.0, color: AppColors.accent),
+                  const SizedBox(width: 6.0),
+                  Text(
+                    AppConstants.contactPhone,
+                    style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.accent, fontSize: 14.0),
+                  ),
+                ],
+              ),
             ),
             
             const PoweredByFooter(),

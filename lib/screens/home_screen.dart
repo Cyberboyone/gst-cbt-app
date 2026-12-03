@@ -508,7 +508,7 @@ class _HomeTab extends StatelessWidget {
         backgroundColor: AppColors.surface,
         title: const Text('Announcements', style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.primary)),
         content: Text(
-          'Welcome to the CBT App!\n\nAll features are 100% offline. Pick a course and start practicing to prepare for your GST exams.',
+          'Welcome to the FUK CBT APP!\n\nAll features are 100% offline. Pick a course and start practicing to prepare for your GST exams.',
           style: TextStyle(color: AppColors.textSecondary, height: 1.4),
         ),
         actions: [

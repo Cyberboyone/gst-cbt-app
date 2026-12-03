@@ -1,0 +1,397 @@
+{
+  "course_id": "cos101",
+  "course_name": "Intro to Computer Science",
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "cos101_001",
+      "text": "A computer can be best defined as:",
+      "options": [
+        "An electronic device that accepts data, processes it and gives information",
+        "A machine that only stores photographs",
+        "An electrical appliance used only for playing music",
+        "A device that converts electricity into light"
+      ],
+      "correct_index": 0,
+      "explanation": "A computer is a programmable electronic device that accepts raw data (input), processes it according to set of instructions, and gives out information (output).",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_002",
+      "text": "Raw, unprocessed facts and figures are called:",
+      "options": [
+        "Information",
+        "Data",
+        "Reports",
+        "Documents"
+      ],
+      "correct_index": 1,
+      "explanation": "Data refers to raw, unprocessed facts, figures or symbols. When data is processed and presented in a meaningful form, it becomes information.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_003",
+      "text": "Which of the following is an input device?",
+      "options": [
+        "Printer",
+        "Monitor",
+        "Scanner",
+        "Speaker"
+      ],
+      "correct_index": 2,
+      "explanation": "A scanner inputs (captures) data/documents into the computer. Printer, monitor and speaker are output devices.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_004",
+      "text": "How many bits make one byte?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "correct_index": 1,
+      "explanation": "One byte consists of 8 bits. A bit is the smallest unit of data (0 or 1).",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_005",
+      "text": "The binary equivalent of the decimal number 10 is:",
+      "options": [
+        "1000",
+        "1010",
+        "1100",
+        "1001"
+      ],
+      "correct_index": 1,
+      "explanation": "10 = 8 + 2 = 1010 in binary (8 and 2 are powers of two: 2^3 and 2^1).",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_006",
+      "text": "The decimal value of the binary number 1111 is:",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "17"
+      ],
+      "correct_index": 2,
+      "explanation": "1111 = 8 + 4 + 2 + 1 = 15 in decimal.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_007",
+      "text": "The part of the computer often called the 'brain' of the computer is the:",
+      "options": [
+        "Monitor",
+        "Central Processing Unit (CPU)",
+        "Keyboard",
+        "Hard disk"
+      ],
+      "correct_index": 1,
+      "explanation": "The CPU (Central Processing Unit) executes instructions and processes data, earning it the name 'brain of the computer'.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_008",
+      "text": "Which unit of the CPU performs arithmetic and logical operations?",
+      "options": [
+        "Control Unit",
+        "Memory Unit",
+        "Arithmetic Logic Unit (ALU)",
+        "Input Unit"
+      ],
+      "correct_index": 2,
+      "explanation": "The ALU carries out all arithmetic (addition, subtraction) and logical (comparison) operations, while the Control Unit directs other units.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_009",
+      "text": "Which type of memory is volatile, i.e. loses its contents when power is switched off?",
+      "options": [
+        "ROM",
+        "RAM",
+        "CD-ROM",
+        "Flash drive"
+      ],
+      "correct_index": 1,
+      "explanation": "RAM (Random Access Memory) is volatile — its contents are lost when the computer is switched off. ROM is non-volatile.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_010",
+      "text": "Which memory keeps its contents even when the computer is powered off?",
+      "options": [
+        "RAM",
+        "Cache memory",
+        "ROM",
+        "Register"
+      ],
+      "correct_index": 2,
+      "explanation": "ROM (Read-Only Memory) is non-volatile; it stores permanent startup instructions (firmware/BIOS).",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_011",
+      "text": "1 kilobyte (KB) is equal to:",
+      "options": [
+        "1000 bits",
+        "1024 bytes",
+        "1024 bits",
+        "1000 kilobytes"
+      ],
+      "correct_index": 1,
+      "explanation": "1 KB = 1024 bytes. Memory sizes are measured in powers of two.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_012",
+      "text": "Which of the following is an example of system software?",
+      "options": [
+        "Microsoft Word",
+        "MS Excel",
+        "Windows 11 operating system",
+        "Adobe Photoshop"
+      ],
+      "correct_index": 2,
+      "explanation": "System software (like operating systems) manages hardware and provides a platform for application software. Word, Excel and Photoshop are application software.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_013",
+      "text": "Which of the following is an application software?",
+      "options": [
+        "Linux kernel",
+        "Android OS",
+        "Microsoft Word",
+        "Device driver"
+      ],
+      "correct_index": 2,
+      "explanation": "Application software is designed for end-user tasks. MS Word is a word processing application; the others are system software.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_014",
+      "text": "Which of these is NOT an operating system?",
+      "options": [
+        "Windows",
+        "Linux",
+        "Oracle",
+        "macOS"
+      ],
+      "correct_index": 2,
+      "explanation": "Oracle is a database management system, not an operating system. Windows, Linux and macOS are operating systems.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_015",
+      "text": "One major function of an operating system is to:",
+      "options": [
+        "Print documents",
+        "Manage computer resources such as memory, files and processors",
+        "Design graphics",
+        "Charge the battery"
+      ],
+      "correct_index": 1,
+      "explanation": "The OS acts as a manager of hardware and software resources, control programs, and provide user interface.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_016",
+      "text": "Which of the following is an output device?",
+      "options": [
+        "Mouse",
+        "Keyboard",
+        "Plotter",
+        "Light pen"
+      ],
+      "correct_index": 2,
+      "explanation": "A plotter outputs (prints) large-format vector graphics such as engineering drawings. Mouse, keyboard and light pen are input devices.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_017",
+      "text": "A laser printer is classified as which type of printer?",
+      "options": [
+        "Impact printer",
+        "Non-impact printer",
+        "Dot-matrix printer",
+        "Typewriter"
+      ],
+      "correct_index": 1,
+      "explanation": "Laser printers are non-impact — the paper is not struck by pins or hammers; toner is fused onto paper using heat and static.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_018",
+      "text": "In computing, a 'software program failure' that copies itself and spreads to other programs is called:",
+      "options": [
+        "Freeware",
+        "Shareware",
+        "Computer virus",
+        "Firmware"
+      ],
+      "correct_index": 2,
+      "explanation": "A computer virus is a malicious program that attaches itself to other programs/files, replicates and disrupts operations.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_019",
+      "text": "Which of the following is used to protect a computer network from unauthorized access?",
+      "options": [
+        "Monitor",
+        "Firewall",
+        "Modem",
+        "Scanner"
+      ],
+      "correct_index": 1,
+      "explanation": "A firewall monitors and controls incoming/outgoing network traffic based on security rules, blocking unauthorized access.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_020",
+      "text": "LAN stands for:",
+      "options": [
+        "Large Area Network",
+        "Local Area Network",
+        "Linked Application Network",
+        "Logical Access Network"
+      ],
+      "correct_index": 1,
+      "explanation": "LAN (Local Area Network) connects computers within a small area such as a laboratory, office or campus.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_021",
+      "text": "The global network of interconnected computers that uses the Internet protocol suite is called the:",
+      "options": [
+        "LAN",
+        "MAN",
+        "Internet",
+        "PAN"
+      ],
+      "correct_index": 2,
+      "explanation": "The Internet is the global 'inter-network' of millions of computers communicating using TCP/IP protocols.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_022",
+      "text": "HTTP used for transferring web pages from a server to a browser stands for:",
+      "options": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "HyperText Type Protocol",
+        "Home Tool Transfer Protocol"
+      ],
+      "correct_index": 0,
+      "explanation": "HTTP (HyperText Transfer Protocol) is the application protocol used for transmitting hypermedia documents on the Web.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_023",
+      "text": "Which of the following is a web browser?",
+      "options": [
+        "Google Chrome",
+        "Microsoft Excel",
+        "Oracle Database",
+        "Windows Defender"
+      ],
+      "correct_index": 0,
+      "explanation": "Google Chrome is a web browser used to access and display websites. Excel is a spreadsheet, Oracle is a DBMS, Defender is antivirus.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_024",
+      "text": "A precise, step-by-step procedure for solving a problem is called an:",
+      "options": [
+        "Algorithm",
+        "Compiler",
+        "Interpreter",
+        "Protocol"
+      ],
+      "correct_index": 0,
+      "explanation": "An algorithm is a finite sequence of clear, unambiguous steps that solves a problem or performs a task.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_025",
+      "text": "In a flowchart, which shape is used to represent a decision point?",
+      "options": [
+        "Rectangle",
+        "Oval",
+        "Diamond",
+        "Parallelogram"
+      ],
+      "correct_index": 2,
+      "explanation": "The diamond shape represents a decision (yes/no question) whose branching leads to different paths.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_026",
+      "text": "Which of the following memory is the fastest?",
+      "options": [
+        "Hard disk",
+        "RAM",
+        "Cache memory",
+        "DVD"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed order: registers > cache > RAM > hard disk > optical disks. Cache sits between CPU and RAM for quick access to frequent data.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_027",
+      "text": "Which of these is a secondary storage device?",
+      "options": [
+        "Register",
+        "Cache",
+        "Hard disk drive",
+        "RAM chip"
+      ],
+      "correct_index": 2,
+      "explanation": "Secondary storage (hard disk, SSD, CD, USB) provides permanent, non-volatile storage outside the CPU, unlike registers/cache/RAM.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_028",
+      "text": "The octal number system uses which base (radix)?",
+      "options": [
+        "2",
+        "8",
+        "10",
+        "16"
+      ],
+      "correct_index": 1,
+      "explanation": "Octal is base 8 (digits 0–7). Binary is base 2, decimal base 10 and hexadecimal base 16.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_029",
+      "text": "GUI, the visual way of interacting with a computer using icons, windows and menus, stands for:",
+      "options": [
+        "General User Interface",
+        "Graphical User Interface",
+        "Global User Input",
+        "Graphical Unified Interpreter"
+      ],
+      "correct_index": 1,
+      "explanation": "A GUI (Graphical User Interface) lets users interact with devices through graphical icons and visual indicators instead of text commands.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_030",
+      "text": "The act of fraudulently obtaining sensitive information (like passwords) by pretending to be a trustworthy entity in an email is called:",
+      "options": [
+        "Phishing",
+        "Formatting",
+        "Browsing",
+        "Archiving"
+      ],
+      "correct_index": 0,
+      "explanation": "Phishing uses fake emails/websites that look legitimate to trick users into revealing passwords, card details or other personal data.",
+      "difficulty": 2
+    }
+  ]
+}
