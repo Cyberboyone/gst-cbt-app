@@ -107,7 +107,7 @@ class AppConstants {
   static const int examMaxQuestions = 50;
 
   // App Metadata
-  static const String appVersion = '1.0.2';
+  static const String appVersion = '1.0.3';
   static const String appName = 'FUK CBT APP';
   static const String poweredBy = 'Powered by Siyayya.com';
   static const String contactEmail = 'support@siyayya.com';

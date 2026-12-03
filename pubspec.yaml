@@ -1,6 +1,6 @@
 name: gst_cbt
 description: FUK CBT APP — a complete CBT practice app for Nigerian university students, powered by a GitHub content backend and offline-first local Hive storage.
-version: 1.0.2+4
+version: 1.0.3+5
 
 environment:
   sdk: '>=3.2.0 <4.0.0'
