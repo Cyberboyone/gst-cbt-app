@@ -392,6 +392,1566 @@
       "correct_index": 0,
       "explanation": "Phishing uses fake emails/websites that look legitimate to trick users into revealing passwords, card details or other personal data.",
       "difficulty": 2
+    },
+    {
+      "id": "cos101_031",
+      "text": "The binary equivalent of the decimal number 13 is:",
+      "options": [
+        "1101",
+        "1011",
+        "1110",
+        "1001"
+      ],
+      "correct_index": 0,
+      "explanation": "13 = 8 + 4 + 1, so the bits for 8, 4 and 1 are set: 1101.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_032",
+      "text": "The decimal value of the binary number 10100 is:",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "26"
+      ],
+      "correct_index": 1,
+      "explanation": "10100 = 16 + 4 = 20.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_033",
+      "text": "The hexadecimal equivalent of the decimal number 255 is:",
+      "options": [
+        "EE",
+        "FE",
+        "FF",
+        "1FF"
+      ],
+      "correct_index": 2,
+      "explanation": "255 = 15 x 16 + 15, and 15 is F in hex, so 255 = FF.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_034",
+      "text": "The binary equivalent of the hexadecimal digit A is:",
+      "options": [
+        "1001",
+        "1010",
+        "1011",
+        "1100"
+      ],
+      "correct_index": 1,
+      "explanation": "A represents 10 in decimal, which is 1010 in binary.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_035",
+      "text": "The decimal value of the octal number 17 is:",
+      "options": [
+        "15",
+        "17",
+        "12",
+        "19"
+      ],
+      "correct_index": 0,
+      "explanation": "17(octal) = 1 x 8 + 7 = 15.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_036",
+      "text": "How many distinct digits does the hexadecimal number system use?",
+      "options": [
+        "8",
+        "10",
+        "16",
+        "32"
+      ],
+      "correct_index": 2,
+      "explanation": "Hex uses digits 0-9 plus letters A-F, giving 16 symbols.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_037",
+      "text": "A group of four bits is called a:",
+      "options": [
+        "byte",
+        "nibble",
+        "word",
+        "record"
+      ],
+      "correct_index": 1,
+      "explanation": "Four bits form a nibble; eight bits form a byte.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_038",
+      "text": "The binary number system uses which digits?",
+      "options": [
+        "0-7",
+        "0 and 1",
+        "0-9",
+        "0-F"
+      ],
+      "correct_index": 1,
+      "explanation": "Binary is base-2, using only 0 and 1.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_039",
+      "text": "Most computers represent text characters using an encoding standard called:",
+      "options": [
+        "ASCII",
+        "MOUSE",
+        "MODEM",
+        "RADIX"
+      ],
+      "correct_index": 0,
+      "explanation": "ASCII (American Standard Code for Information Interchange) maps characters to numbers; 8 bits per character.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_040",
+      "text": "1 gigabyte (GB) is equal to:",
+      "options": [
+        "1024 MB",
+        "1024 bits",
+        "1000 bytes",
+        "1024 KB"
+      ],
+      "correct_index": 0,
+      "explanation": "Using the binary convention, each step up multiplies by 1024: KB, MB, GB, TB.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_041",
+      "text": "The speed of a modern computer's processor is usually measured in:",
+      "options": [
+        "gigahertz (GHz)",
+        "gigabytes (GB)",
+        "gigapixels",
+        "gigabits per mouse"
+      ],
+      "correct_index": 0,
+      "explanation": "GHz measures clock cycles per second - billions of cycles each second.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_042",
+      "text": "One megahertz (MHz) means:",
+      "options": [
+        "one million cycles per second",
+        "one million bytes",
+        "one million bits",
+        "one thousand cycles per second"
+      ],
+      "correct_index": 0,
+      "explanation": "Mega = one million; hertz = cycles per second.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_043",
+      "text": "Printer print resolution is measured in:",
+      "options": [
+        "dots per inch (DPI)",
+        "pixels per gallon",
+        "bits per byte",
+        "cycles per minute"
+      ],
+      "correct_index": 0,
+      "explanation": "The higher the DPI, the sharper the printed output.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_044",
+      "text": "Digital camera resolution is commonly described in:",
+      "options": [
+        "megapixels",
+        "megahertz",
+        "dpi only",
+        "bytes per frame"
+      ],
+      "correct_index": 0,
+      "explanation": "A megapixel equals one million picture elements on the sensor.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_045",
+      "text": "The first electronic general-purpose digital computer, built in 1946, was the:",
+      "options": [
+        "ENIAC",
+        "EDVAC",
+        "UNIVAC",
+        "IBM 701"
+      ],
+      "correct_index": 0,
+      "explanation": "ENIAC (Electronic Numerical Integrator and Computer) used about 18,000 vacuum tubes.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_046",
+      "text": "Who is celebrated as the 'father of the computer' for designing the Analytical Engine?",
+      "options": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Blaise Pascal",
+        "Alan Turing"
+      ],
+      "correct_index": 0,
+      "explanation": "Babbage's 1830s Analytical Engine had many features of a modern computer.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_047",
+      "text": "Who is regarded as the first computer programmer?",
+      "options": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Charles Babbage",
+        "Herman Hollerith"
+      ],
+      "correct_index": 0,
+      "explanation": "Ada Lovelace wrote notes describing an algorithm for Babbage's machine - the first program.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_048",
+      "text": "First generation computers (1940s-1950s) mainly used:",
+      "options": [
+        "vacuum tubes",
+        "transistors",
+        "integrated circuits",
+        "microprocessors"
+      ],
+      "correct_index": 0,
+      "explanation": "Vacuum tubes made first-generation machines huge, hot and power-hungry.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_049",
+      "text": "Transistors replaced vacuum tubes in which generation of computers?",
+      "options": [
+        "Second",
+        "First",
+        "Third",
+        "Fourth"
+      ],
+      "correct_index": 0,
+      "explanation": "Second-generation machines were smaller, faster and more reliable.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_050",
+      "text": "The introduction of the integrated circuit (IC) defined the:",
+      "options": [
+        "third generation of computers",
+        "first generation of computers",
+        "fourth generation of computers",
+        "fifth generation of computers"
+      ],
+      "correct_index": 0,
+      "explanation": "ICs packed many transistors onto a single silicon chip.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_051",
+      "text": "Fourth generation computers are built around the:",
+      "options": [
+        "microprocessor (VLSI)",
+        "vacuum tube",
+        "relay switch",
+        "water clock"
+      ],
+      "correct_index": 0,
+      "explanation": "Very large scale integration put a whole CPU on one chip, enabling the personal computer.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_052",
+      "text": "ENIAC was originally built to help compute:",
+      "options": [
+        "artillery firing tables",
+        "weather satellites only",
+        "stock exchange prices",
+        "human DNA sequences"
+      ],
+      "correct_index": 0,
+      "explanation": "Its main wartime job was calculating artillery trajectories.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_053",
+      "text": "The main printed circuit board that connects all components of a computer is the:",
+      "options": [
+        "motherboard",
+        "monitor board",
+        "sound card",
+        "power supply"
+      ],
+      "correct_index": 0,
+      "explanation": "The motherboard hosts the CPU, memory, expansion slots and connectors.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_054",
+      "text": "Which part of the CPU directs operations and coordinates other units?",
+      "options": [
+        "Control Unit",
+        "Arithmetic Logic Unit",
+        "Register file",
+        "Cache memory"
+      ],
+      "correct_index": 0,
+      "explanation": "The control unit fetches, decodes and executes instructions, timing all operations.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_055",
+      "text": "The fastest small storage locations inside the CPU itself are called:",
+      "options": [
+        "registers",
+        "hard disks",
+        "RAM modules",
+        "CD-ROMs"
+      ],
+      "correct_index": 0,
+      "explanation": "Registers hold data the CPU is working on right now.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_056",
+      "text": "Cache memory is used to:",
+      "options": [
+        "speed up access to frequently used data",
+        "store the operating system permanently",
+        "print documents",
+        "cool the processor"
+      ],
+      "correct_index": 0,
+      "explanation": "Fast cache sits between the CPU and main RAM to reduce waiting.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_057",
+      "text": "Which storage device has no moving parts and is generally faster than a hard disk?",
+      "options": [
+        "Solid State Drive (SSD)",
+        "Spinning hard disk (HDD)",
+        "Floppy disk",
+        "Magnetic tape"
+      ],
+      "correct_index": 0,
+      "explanation": "SSDs use flash memory, giving quicker access and better shock resistance.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_058",
+      "text": "CDs and DVDs store data that is read by a:",
+      "options": [
+        "laser beam",
+        "magnetic head",
+        "needle",
+        "pin drum"
+      ],
+      "correct_index": 0,
+      "explanation": "Optical drives read pits and lands on the disc surface with a laser.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_059",
+      "text": "Blu-ray discs hold more data than ordinary DVDs mainly because they use:",
+      "options": [
+        "a blue-violet laser with a shorter wavelength",
+        "larger discs",
+        "magnetic coating",
+        "more tracks of ink"
+      ],
+      "correct_index": 0,
+      "explanation": "The shorter wavelength allows pits to be packed more densely.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_060",
+      "text": "A USB flash drive is a:",
+      "options": [
+        "portable solid-state storage device",
+        "spinning magnetic disk",
+        "print buffer",
+        "cooling fan"
+      ],
+      "correct_index": 0,
+      "explanation": "Flash drives combine USB connectivity with non-volatile flash memory.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_061",
+      "text": "Adding more RAM to a computer mainly allows it to:",
+      "options": [
+        "run more programs at the same time more smoothly",
+        "store files permanently",
+        "increase internet speed",
+        "improve screen colours"
+      ],
+      "correct_index": 0,
+      "explanation": "RAM holds the data of running programs; too little forces slow swapping to disk.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_062",
+      "text": "ROM is important at startup because it stores:",
+      "options": [
+        "the boot instructions that start the computer",
+        "the user's documents",
+        "the web browser",
+        "virus definitions"
+      ],
+      "correct_index": 0,
+      "explanation": "ROM/ firmware holds the bootstrap program that loads the operating system.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_063",
+      "text": "The process of loading the operating system into memory when a computer starts is called:",
+      "options": [
+        "booting",
+        "browsing",
+        "caching",
+        "compiling"
+      ],
+      "correct_index": 0,
+      "explanation": "Booting runs the boot loader held in firmware.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_064",
+      "text": "A computer monitor is classified as an:",
+      "options": [
+        "output device",
+        "input device",
+        "storage device",
+        "processing device"
+      ],
+      "correct_index": 0,
+      "explanation": "The monitor displays processed information as text and images.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_065",
+      "text": "Screen resolution refers to:",
+      "options": [
+        "the number of pixels displayed on the screen",
+        "the size of the monitor in inches",
+        "the brightness of the screen",
+        "the number of colours in a file"
+      ],
+      "correct_index": 0,
+      "explanation": "More pixels in the same area means a sharper image.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_066",
+      "text": "Which device converts a printed document into a digital file?",
+      "options": [
+        "Scanner",
+        "Plotter",
+        "Printer",
+        "Speaker"
+      ],
+      "correct_index": 0,
+      "explanation": "Scanners digitize paper documents and photos for editing or storage.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_067",
+      "text": "An OMR (Optical Mark Reader) is mainly used to read:",
+      "options": [
+        "marked answer sheets such as bubble sheets",
+        "3D models",
+        "sound waves",
+        "fingerprint scans only"
+      ],
+      "correct_index": 0,
+      "explanation": "Exams and lotteries commonly use OMR-marked forms.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_068",
+      "text": "OCR software is used to:",
+      "options": [
+        "recognize printed text from images so it becomes editable",
+        "cut paper to size",
+        "burn CDs",
+        "increase RAM"
+      ],
+      "correct_index": 0,
+      "explanation": "Optical Character Recognition converts scans into editable text.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_069",
+      "text": "Barcode readers are commonly used in:",
+      "options": [
+        "shops and supermarkets for pricing and stock",
+        "hospital surgery only",
+        "aircraft cockpits",
+        "power stations"
+      ],
+      "correct_index": 0,
+      "explanation": "Scanning a barcode at a point-of-sale terminal identifies the product.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_070",
+      "text": "Which output device produces large-format vector graphics such as architectural drawings?",
+      "options": [
+        "Plotter",
+        "Dot-matrix printer",
+        "Monitor",
+        "Scanner"
+      ],
+      "correct_index": 0,
+      "explanation": "Plotters use pens or ink to draw precise large lines on rolls of paper.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_071",
+      "text": "A printer that strikes pins against an inked ribbon is a:",
+      "options": [
+        "dot-matrix printer",
+        "laser printer",
+        "thermal printer",
+        "3D printer"
+      ],
+      "correct_index": 0,
+      "explanation": "Impact printing lets dot-matrix machines print multipart forms like receipts.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_072",
+      "text": "Which type of printer sprays tiny droplets of liquid ink onto paper?",
+      "options": [
+        "Inkjet",
+        "Laser",
+        "Dot-matrix",
+        "Line printer"
+      ],
+      "correct_index": 0,
+      "explanation": "Inkjets are common at home and give good photo quality.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_073",
+      "text": "A 3D printer creates objects by:",
+      "options": [
+        "depositing material layer by layer from a digital model",
+        "spraying ink on paper",
+        "burning pits on a disc",
+        "punching cards"
+      ],
+      "correct_index": 0,
+      "explanation": "Additive manufacturing builds physical parts from plastics, metals or resins.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_074",
+      "text": "A touchscreen is unusual because it works as both:",
+      "options": [
+        "input and output device",
+        "storage and processing device",
+        "only output",
+        "only input"
+      ],
+      "correct_index": 0,
+      "explanation": "It displays information (output) and accepts finger touches (input).",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_075",
+      "text": "A mouse, trackball and touchpad are all examples of:",
+      "options": [
+        "pointing devices",
+        " printers",
+        "output devices",
+        "system software"
+      ],
+      "correct_index": 0,
+      "explanation": "They control the position of the on-screen pointer.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_076",
+      "text": "On a standard keyboard, the F1 to F12 keys are called:",
+      "options": [
+        "function keys",
+        "arrow keys",
+        "modifier keys",
+        "alphanumeric keys"
+      ],
+      "correct_index": 0,
+      "explanation": "Function keys perform shortcuts that vary by software.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_077",
+      "text": "Which port carries both digital video and digital audio to a monitor or TV?",
+      "options": [
+        "HDMI",
+        "VGA",
+        "PS/2",
+        "Ethernet"
+      ],
+      "correct_index": 0,
+      "explanation": "HDMI is the modern standard for audio-video connections.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_078",
+      "text": "An Ethernet port is used to connect a computer to:",
+      "options": [
+        "a wired network",
+        "speakers",
+        "a projector only",
+        "the power grid"
+      ],
+      "correct_index": 0,
+      "explanation": "RJ45 Ethernet ports provide reliable wired LAN connections.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_079",
+      "text": "Speakers and headphones are examples of:",
+      "options": [
+        "audio output devices",
+        "audio input devices",
+        "pointing devices",
+        "storage devices"
+      ],
+      "correct_index": 0,
+      "explanation": "They convert electrical signals into sound.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_080",
+      "text": "An operating system feature that lets many users share a computer's processing at the same time is called:",
+      "options": [
+        "time-sharing",
+        "spooling",
+        "booting",
+        "defragmentation"
+      ],
+      "correct_index": 0,
+      "explanation": "Time-sharing slices CPU time among many users or tasks.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_081",
+      "text": "Multitasking means:",
+      "options": [
+        "running more than one program at the same time",
+        "printing two documents",
+        "switching the monitor off",
+        "compressing files"
+      ],
+      "correct_index": 0,
+      "explanation": "Modern OSs juggle many processes rapidly, giving the illusion of simultaneity.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_082",
+      "text": "In a file system, files that share similar names or purposes are grouped in a:",
+      "options": [
+        "folder (directory)",
+        "cursor",
+        "partition table only",
+        "pixel"
+      ],
+      "correct_index": 0,
+      "explanation": "Directories give the file hierarchy its tree structure.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_083",
+      "text": "A file name ending in .jpg most likely tells us the file is:",
+      "options": [
+        "an image",
+        "a music track",
+        "a text document",
+        "an executable program"
+      ],
+      "correct_index": 0,
+      "explanation": "File extensions hint at format: .mp3 is audio, .txt is text, .exe is a program.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_084",
+      "text": "A program that translates an entire high-level program into machine code before it runs is a:",
+      "options": [
+        "compiler",
+        "interpreter",
+        "editor",
+        "assembler loader"
+      ],
+      "correct_index": 0,
+      "explanation": "Compilers produce standalone executable files, e.g. C/C++.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_085",
+      "text": "Which translates and runs a program one statement at a time, without producing a separate executable?",
+      "options": [
+        "Interpreter",
+        "Compiler",
+        "Linker",
+        "Device driver"
+      ],
+      "correct_index": 0,
+      "explanation": "Interpreters suit scripting languages like Python and beginner BASIC.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_086",
+      "text": "The only language a computer's CPU can execute directly is:",
+      "options": [
+        "machine language",
+        "assembly language",
+        "a high-level language",
+        "SQL"
+      ],
+      "correct_index": 0,
+      "explanation": "Machine language is pure binary instruction codes.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_087",
+      "text": "Assembly language programs use:",
+      "options": [
+        "mnemonics such as MOV and ADD",
+        "only binary 1s and 0s typed as text",
+        "English sentences",
+        "flowchart symbols"
+      ],
+      "correct_index": 0,
+      "explanation": "Each assembly mnemonic maps closely to one machine instruction.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_088",
+      "text": "A high-level language is described as machine-independent because:",
+      "options": [
+        "its programs can run on different types of computers with little change",
+        "it runs without any computer",
+        "it needs no compiler",
+        "it is written in binary"
+      ],
+      "correct_index": 0,
+      "explanation": "Portability is a key advantage over assembly and machine code.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_089",
+      "text": "The process of finding and removing errors from a program is called:",
+      "options": [
+        "debugging",
+        "formatting",
+        "compiling",
+        "browsing"
+      ],
+      "correct_index": 0,
+      "explanation": "Bugs range from typos to faulty logic.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_090",
+      "text": "A program that runs without errors but produces wrong results has a:",
+      "options": [
+        "logic error",
+        "syntax error",
+        "hardware fault",
+        "network error"
+      ],
+      "correct_index": 0,
+      "explanation": "Logic errors mean the algorithm itself is flawed.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_091",
+      "text": "In a flowchart, the oval (rounded rectangle) symbol represents:",
+      "options": [
+        "the start or end of the process",
+        "a calculation",
+        "input/output",
+        "a decision"
+      ],
+      "correct_index": 0,
+      "explanation": "The terminal symbol marks where the flow begins and stops.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_092",
+      "text": "In a flowchart, a rectangle is used to show:",
+      "options": [
+        "a process or computation",
+        "a decision",
+        "start/end",
+        "document storage"
+      ],
+      "correct_index": 0,
+      "explanation": "Processing steps such as calculations sit inside rectangles.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_093",
+      "text": "A parallelogram in a flowchart represents:",
+      "options": [
+        "input or output",
+        "a decision",
+        "a loop",
+        "a terminal"
+      ],
+      "correct_index": 0,
+      "explanation": "Data going in or results coming out use the parallelogram.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_094",
+      "text": "Arrows in a flowchart indicate:",
+      "options": [
+        "the flow of control from one step to the next",
+        "data storage capacity",
+        "printer settings",
+        "memory size"
+      ],
+      "correct_index": 0,
+      "explanation": "Flowlines connect symbols and show execution order.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_095",
+      "text": "A written, informal description of an algorithm using structured English-like statements is called:",
+      "options": [
+        "pseudocode",
+        "flowchart",
+        "machine code",
+        "bytecode"
+      ],
+      "correct_index": 0,
+      "explanation": "Pseudocode helps plan logic before writing real code.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_096",
+      "text": "An algorithm must terminate after a finite number of steps. This property is called:",
+      "options": [
+        "finiteness",
+        "definiteness",
+        "effectiveness",
+        "input"
+      ],
+      "correct_index": 0,
+      "explanation": "Finiteness distinguishes an algorithm from an endless procedure.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_097",
+      "text": "A loop that repeats a fixed, known number of times is usually a:",
+      "options": [
+        "for loop",
+        "while loop",
+        "repeat-until loop only",
+        "nested branch"
+      ],
+      "correct_index": 0,
+      "explanation": "For loops count iterations explicitly.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_098",
+      "text": "A while loop repeats its body:",
+      "options": [
+        "as long as its condition remains true",
+        "exactly ten times",
+        "only once",
+        "only when false"
+      ],
+      "correct_index": 0,
+      "explanation": "While loops are used when the number of iterations is not known in advance.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_099",
+      "text": "In programming, a variable is:",
+      "options": [
+        "a named storage location whose value can change",
+        "a permanent hardware chip",
+        "a type of error",
+        "an output device"
+      ],
+      "correct_index": 0,
+      "explanation": "Variables hold values that programs read and update.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_100",
+      "text": "A syntax error occurs when:",
+      "options": [
+        "the program violates the grammar rules of the language",
+        "the program gives wrong answers but runs fine",
+        "the monitor breaks",
+        "the printer runs out of ink"
+      ],
+      "correct_index": 0,
+      "explanation": "Compilers and interpreters reject code with syntax errors before it runs.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_101",
+      "text": "A network that spans countries or continents, such as the internet, is a:",
+      "options": [
+        "WAN",
+        "LAN",
+        "MAN",
+        "PAN"
+      ],
+      "correct_index": 0,
+      "explanation": "Wide Area Networks cover large geographic distances.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_102",
+      "text": "A network that covers a single city is called a:",
+      "options": [
+        "MAN",
+        "WAN",
+        "PAN",
+        "LAN"
+      ],
+      "correct_index": 0,
+      "explanation": "Metropolitan Area Networks link sites within a city.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_103",
+      "text": "Bluetooth headsets connecting to a phone form a:",
+      "options": [
+        "PAN (Personal Area Network)",
+        "WAN",
+        "MAN",
+        "backbone network"
+      ],
+      "correct_index": 0,
+      "explanation": "Personal Area Networks cover a few metres around one person.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_104",
+      "text": "In a star topology, all computers connect to:",
+      "options": [
+        "a central hub or switch",
+        "each other in a closed loop",
+        "one shared backbone cable",
+        "nothing - they are wireless"
+      ],
+      "correct_index": 0,
+      "explanation": "If the central device fails, the whole star network goes down.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_105",
+      "text": "In which topology is each device connected to exactly two others forming a closed loop?",
+      "options": [
+        "Ring",
+        "Star",
+        "Bus",
+        "Mesh"
+      ],
+      "correct_index": 0,
+      "explanation": "Data travels around the ring, often using a token.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_106",
+      "text": "A bus topology uses:",
+      "options": [
+        "a single main cable with terminators at each end",
+        "a central hub",
+        "many redundant links",
+        "satellites only"
+      ],
+      "correct_index": 0,
+      "explanation": "A break in the backbone cable disables the entire bus network.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_107",
+      "text": "Which topology offers the highest reliability because many devices have redundant links?",
+      "options": [
+        "Mesh",
+        "Bus",
+        "Star",
+        "Ring"
+      ],
+      "correct_index": 0,
+      "explanation": "Mesh networks reroute traffic around failures - at the cost of cabling.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_108",
+      "text": "The device that connects different networks and forwards packets between them is a:",
+      "options": [
+        "router",
+        "switch",
+        "hub",
+        "repeater"
+      ],
+      "correct_index": 0,
+      "explanation": "Routers choose paths between networks using routing tables.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_109",
+      "text": "A switch on a LAN:",
+      "options": [
+        "forwards data only to the specific device it is addressed to",
+        "broadcasts everything to all ports always",
+        "converts signals to radio",
+        "connects two different protocols"
+      ],
+      "correct_index": 0,
+      "explanation": "Switches learn MAC addresses and reduce unnecessary traffic.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_110",
+      "text": "A hub differs from a switch because a hub:",
+      "options": [
+        "broadcasts incoming data to all connected devices",
+        "is faster and smarter",
+        "filters by MAC address",
+        "can never fail"
+      ],
+      "correct_index": 0,
+      "explanation": "Hubs share one collision domain and waste bandwidth.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_111",
+      "text": "A modem performs which two operations?",
+      "options": [
+        "Modulation and demodulation",
+        "Printing and scanning",
+        "Editing and compiling",
+        "Encoding and decoding video"
+      ],
+      "correct_index": 0,
+      "explanation": "Modems convert digital data to analog signals and back for transmission lines.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_112",
+      "text": "A repeater is used to:",
+      "options": [
+        "regenerate weakened signals so they travel further",
+        "assign IP addresses",
+        "filter viruses",
+        "translate domain names"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeaters counteract attenuation on long cable runs.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_113",
+      "text": "A gateway is used to connect networks that use:",
+      "options": [
+        "different protocols and architectures",
+        "the same cable type",
+        "only wireless links",
+        "Windows only"
+      ],
+      "correct_index": 0,
+      "explanation": "Gateways translate at multiple OSI layers.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_114",
+      "text": "An IP address is:",
+      "options": [
+        "a unique numerical label assigned to each device on a network",
+        "the physical name of a computer",
+        "a website's domain name",
+        "a cable standard"
+      ],
+      "correct_index": 0,
+      "explanation": "IP addresses let devices locate and identify each other.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_115",
+      "text": "IPv4 addresses consist of how many bits?",
+      "options": [
+        "32",
+        "16",
+        "64",
+        "128"
+      ],
+      "correct_index": 0,
+      "explanation": "IPv4 uses 32 bits, written as four octets like 192.168.1.1; IPv6 uses 128 bits.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_116",
+      "text": "The Domain Name System (DNS) is responsible for:",
+      "options": [
+        "translating domain names into IP addresses",
+        "assigning MAC addresses",
+        "encrypting emails",
+        "printing web pages"
+      ],
+      "correct_index": 0,
+      "explanation": "DNS is often called the internet's phone book.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_117",
+      "text": "A URL is:",
+      "options": [
+        "the address of a resource on the web",
+        "a type of computer virus",
+        "a network topology",
+        "an operating system"
+      ],
+      "correct_index": 0,
+      "explanation": "URLs like https://example.com/index.html locate web resources.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_118",
+      "text": "Which protocol is used for sending email?",
+      "options": [
+        "SMTP",
+        "POP3",
+        "HTTP",
+        "FTP"
+      ],
+      "correct_index": 0,
+      "explanation": "SMTP carries outgoing mail; POP3/IMAP retrieve it.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_119",
+      "text": "Which protocol(s) are used for receiving email from a mail server?",
+      "options": [
+        "POP3 or IMAP",
+        "SMTP only",
+        "FTP only",
+        "SNMP"
+      ],
+      "correct_index": 0,
+      "explanation": "POP3 downloads mail; IMAP keeps it synchronized on the server.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_120",
+      "text": "FTP is used for:",
+      "options": [
+        "transferring files between computers on a network",
+        "sending email",
+        "browsing websites",
+        "resolving domain names"
+      ],
+      "correct_index": 0,
+      "explanation": "File Transfer Protocol moves files to and from servers.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_121",
+      "text": "The basic protocol suite of the internet is:",
+      "options": [
+        "TCP/IP",
+        "HTML",
+        "DNS",
+        "HTTP"
+      ],
+      "correct_index": 0,
+      "explanation": "TCP handles reliable delivery; IP handles addressing and routing.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_122",
+      "text": "Wi-Fi allows devices to connect to a network using:",
+      "options": [
+        "radio waves",
+        "telephone copper only",
+        "infrared pens",
+        "power lines only"
+      ],
+      "correct_index": 0,
+      "explanation": "Wireless LANs use radio frequencies in the 2.4 and 5 GHz bands.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_123",
+      "text": "An intranet is:",
+      "options": [
+        "a private network within an organization",
+        "the public internet",
+        "a wireless keyboard",
+        "a backup server"
+      ],
+      "correct_index": 0,
+      "explanation": "Intranets apply web technologies inside companies and campuses.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_124",
+      "text": "Bandwidth refers to:",
+      "options": [
+        "the maximum rate at which data can be transmitted",
+        "the physical thickness of a cable",
+        "the number of computers on a network",
+        "the age of a router"
+      ],
+      "correct_index": 0,
+      "explanation": "Bandwidth is usually measured in bits per second.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_125",
+      "text": "HTML stands for:",
+      "options": [
+        "HyperText Markup Language",
+        "High Transfer Machine Language",
+        "Home Tool Markup Link",
+        "Hyper Terminal Main Link"
+      ],
+      "correct_index": 0,
+      "explanation": "HTML structures web pages; CSS styles them and JavaScript adds behaviour.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_126",
+      "text": "In client-server computing, the client is the device that:",
+      "options": [
+        "requests services or resources",
+        "always stores all the data",
+        "is always a supercomputer",
+        "routes traffic"
+      ],
+      "correct_index": 0,
+      "explanation": "Servers wait for and respond to client requests.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_127",
+      "text": "Downloading a file means:",
+      "options": [
+        "copying data from a remote server to your computer",
+        "sending data from your computer to a server",
+        "deleting a file",
+        "compressing a file"
+      ],
+      "correct_index": 0,
+      "explanation": "Uploading is the reverse - sending your data to a server.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_128",
+      "text": "A search engine such as Google is software that:",
+      "options": [
+        "indexes and retrieves information from the web",
+        "displays web pages only",
+        "stores your emails",
+        "connects hardware devices"
+      ],
+      "correct_index": 0,
+      "explanation": "Search engines crawl, index and rank web content.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_129",
+      "text": "A computer virus differs from a worm because a virus:",
+      "options": [
+        "needs a host file or program to spread",
+        "spreads only through networks by itself",
+        "is always harmless",
+        "cannot be detected"
+      ],
+      "correct_index": 0,
+      "explanation": "Viruses attach to host files; worms are standalone and self-propagating.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_130",
+      "text": "Which malware disguises itself as legitimate software to trick users into installing it?",
+      "options": [
+        "Trojan horse",
+        "Worm",
+        "Firewall",
+        "Antivirus"
+      ],
+      "correct_index": 0,
+      "explanation": "Trojans do not self-replicate but open backdoors or steal data.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_131",
+      "text": "Ransomware attacks work by:",
+      "options": [
+        "encrypting the victim's files and demanding payment",
+        "broadcasting network traffic",
+        "printing unwanted pages",
+        "changing the desktop wallpaper"
+      ],
+      "correct_index": 0,
+      "explanation": "Backups are the strongest defence against ransomware.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_132",
+      "text": "Spyware is designed to:",
+      "options": [
+        "secretly monitor user activity and collect information",
+        "destroy the hard drive",
+        "speed up the internet",
+        "organize files"
+      ],
+      "correct_index": 0,
+      "explanation": "Keyloggers and tracking cookies are common spyware forms.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_133",
+      "text": "Antivirus software should be updated regularly because:",
+      "options": [
+        "new malware signatures appear every day",
+        "updates change the wallpaper",
+        "updates delete old files",
+        "it is required by law everywhere"
+      ],
+      "correct_index": 0,
+      "explanation": "Outdated definitions cannot detect newer threats.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_134",
+      "text": "Encryption converts readable plaintext into:",
+      "options": [
+        "ciphertext that can only be read with a key",
+        "compressed files",
+        "binary music",
+        "printouts"
+      ],
+      "correct_index": 0,
+      "explanation": "Symmetric and asymmetric keys control who can decrypt.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_135",
+      "text": "Which of these is the strongest password practice?",
+      "options": [
+        "A long mix of letters, numbers and symbols, unique per account",
+        "Your date of birth",
+        "The word password123",
+        "The same password everywhere"
+      ],
+      "correct_index": 0,
+      "explanation": "Password managers help keep long unique passwords safe.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_136",
+      "text": "Two-factor authentication requires:",
+      "options": [
+        "something you know plus something you have, like an OTP",
+        "two passwords",
+        "two monitors",
+        "two users typing"
+      ],
+      "correct_index": 0,
+      "explanation": "SMS or app-generated codes defeat stolen-password attacks.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_137",
+      "text": "Social engineering in cyber attack means:",
+      "options": [
+        "manipulating people into giving up confidential information",
+        "attacking social media servers",
+        "rewiring office networks",
+        "guessing passwords by brute force"
+      ],
+      "correct_index": 0,
+      "explanation": "Pretexting and baiting exploit human trust, not technical flaws.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_138",
+      "text": "Regular data backup protects an organization mainly against:",
+      "options": [
+        "data loss from failures, theft or ransomware",
+        "slow internet",
+        "screen scratches",
+        "keyboard spills"
+      ],
+      "correct_index": 0,
+      "explanation": "The 3-2-1 rule: three copies, two media types, one offsite.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_139",
+      "text": "Making unauthorized copies of commercial software for distribution is called:",
+      "options": [
+        "software piracy",
+        "debugging",
+        "virtualization",
+        "hosting"
+      ],
+      "correct_index": 0,
+      "explanation": "Piracy violates copyright law and exposes users to malware.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_140",
+      "text": "Which of the following best describes a strong computing policy for public institutions?",
+      "options": [
+        "Role-based access control with audit logs",
+        "Shared admin passwords written on sticky notes",
+        "Disabling firewalls for speed",
+        "Installing free software from unknown sites"
+      ],
+      "correct_index": 0,
+      "explanation": "Least privilege plus accountability deters and records misuse.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_141",
+      "text": "Artificial intelligence aims to build systems that:",
+      "options": [
+        "perform tasks that normally require human intelligence",
+        "only run spreadsheets",
+        "replace all electricity",
+        "print faster"
+      ],
+      "correct_index": 0,
+      "explanation": "AI includes reasoning, learning, perception and language.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_142",
+      "text": "Machine learning differs from traditional programming because the system:",
+      "options": [
+        "learns patterns from data instead of following fixed instructions only",
+        "never improves",
+        "works without any data",
+        "runs only on paper"
+      ],
+      "correct_index": 0,
+      "explanation": "Models are trained on datasets rather than hard-coded rules.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_143",
+      "text": "The Internet of Things (IoT) refers to:",
+      "options": [
+        "everyday devices connected to the internet that exchange data",
+        "a search engine",
+        "a programming language",
+        "a type of processor"
+      ],
+      "correct_index": 0,
+      "explanation": "Smart bulbs, watches and sensors are classic IoT devices.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_144",
+      "text": "Cloud computing provides:",
+      "options": [
+        "on-demand access to shared computing resources over the internet",
+        "only local hard drive space",
+        "printed backups",
+        "analog telephone service"
+      ],
+      "correct_index": 0,
+      "explanation": "Users rent storage, software and power from providers instead of owning hardware.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_145",
+      "text": "Virtual reality (VR) headsets create:",
+      "options": [
+        "immersive simulated environments",
+        "flat printed maps",
+        "password lists",
+        "backup power"
+      ],
+      "correct_index": 0,
+      "explanation": "VR fully immerses the user; AR overlays digital content on the real world.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_146",
+      "text": "Which type of computer is used for the most complex simulations such as weather forecasting?",
+      "options": [
+        "Supercomputer",
+        "Smartphone",
+        "Laptop",
+        "Calculator"
+      ],
+      "correct_index": 0,
+      "explanation": "Supercomputers rank among the fastest machines in the world.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_147",
+      "text": "Large mainframe computers in banks are mainly used for:",
+      "options": [
+        "bulk, reliable processing of enormous transaction volumes",
+        "gaming only",
+        "designing 3D films",
+        "controlling robots in space"
+      ],
+      "correct_index": 0,
+      "explanation": "Mainframes emphasize reliability and I/O throughput.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_148",
+      "text": "Computers built into everyday appliances such as cars and washing machines are called:",
+      "options": [
+        "embedded systems",
+        "supercomputers",
+        "mainframes",
+        "quantum relays"
+      ],
+      "correct_index": 0,
+      "explanation": "Embedded systems run dedicated functions inside larger devices.",
+      "difficulty": 2
+    },
+    {
+      "id": "cos101_149",
+      "text": "Discarded electronic equipment such as old phones and monitors is known as:",
+      "options": [
+        "e-waste",
+        "biowaste",
+        "paper waste",
+        "solid fuel"
+      ],
+      "correct_index": 0,
+      "explanation": "E-waste leaches toxins and is a growing recycling challenge.",
+      "difficulty": 1
+    },
+    {
+      "id": "cos101_150",
+      "text": "Which of the following is the best example of good digital citizenship?",
+      "options": [
+        "Respecting others online, protecting passwords and citing sources",
+        "Sharing everyone's passwords",
+        "Downloading pirated films",
+        "Spreading unverified rumours"
+      ],
+      "correct_index": 0,
+      "explanation": "Ethics and safety go hand in hand with computer use.",
+      "difficulty": 1
     }
   ]
 }

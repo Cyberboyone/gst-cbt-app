@@ -392,6 +392,1566 @@
       "correct_index": 0,
       "explanation": "Cells form tissues, tissues form organs, organs form systems, and systems make up the complete organism.",
       "difficulty": 2
+    },
+    {
+      "id": "bio101_031",
+      "text": "One of the three cell theories states that:",
+      "options": [
+        "all living organisms are composed of cells",
+        "all cells are visible without a microscope",
+        "cells arise from non-living matter",
+        "every cell has a nucleus"
+      ],
+      "correct_index": 0,
+      "explanation": "Schleiden and Schwann proposed that cells are the building blocks of all living things.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_032",
+      "text": "Rudolf Virchow's contribution to cell theory was the conclusion that:",
+      "options": [
+        "all cells arise from pre-existing cells",
+        "cells are the smallest unit of life",
+        "plants and animals differ completely",
+        "cells have cell walls"
+      ],
+      "correct_index": 0,
+      "explanation": "Omnis cellula e cellula - new cells come only from existing cells, rejecting spontaneous generation.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_033",
+      "text": "Bacteria are classified as prokaryotes mainly because they:",
+      "options": [
+        "lack a true nucleus bounded by a membrane",
+        "are always harmful",
+        "have no cytoplasm",
+        "cannot reproduce"
+      ],
+      "correct_index": 0,
+      "explanation": "Their DNA floats freely in the nucleoid region.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_034",
+      "text": "Which of these organisms is a eukaryote?",
+      "options": [
+        "Fungus (e.g. yeast)",
+        "Bacterium",
+        "Mycoplasma",
+        "Actinomycete"
+      ],
+      "correct_index": 0,
+      "explanation": "Fungi, plants, animals and protists all have membrane-bound nuclei.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_035",
+      "text": "A microscope with a x10 eyepiece and a x40 objective magnifies the specimen by:",
+      "options": [
+        "400 times",
+        "50 times",
+        "40 times",
+        "100 times"
+      ],
+      "correct_index": 0,
+      "explanation": "Total magnification = eyepiece power multiplied by objective power.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_036",
+      "text": "Biological specimens are often stained before viewing under a microscope in order to:",
+      "options": [
+        "increase contrast so structures become visible",
+        "kill all cells permanently",
+        "make them glow",
+        "change their colour class"
+      ],
+      "correct_index": 0,
+      "explanation": "Dyes such as iodine or methylene blue highlight nuclei and other parts.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_037",
+      "text": "The fluid mosaic model describes the cell membrane as:",
+      "options": [
+        "a phospholipid bilayer with embedded proteins",
+        "a rigid cellulose wall",
+        "a single layer of protein",
+        "a hollow tube of cytoplasm"
+      ],
+      "correct_index": 0,
+      "explanation": "Phospholipids with hydrophilic heads and hydrophobic tails give the membrane its fluid character.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_038",
+      "text": "The cell membrane is said to be selectively permeable because it:",
+      "options": [
+        "controls which substances enter and leave the cell",
+        "lets everything pass freely",
+        "blocks all substances",
+        "is completely impermeable to water"
+      ],
+      "correct_index": 0,
+      "explanation": "Selective permeability maintains the cell's internal environment.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_039",
+      "text": "The movement of molecules from a region of high concentration to low concentration without energy is called:",
+      "options": [
+        "simple diffusion",
+        "active transport",
+        "endocytosis",
+        "osmoregulation"
+      ],
+      "correct_index": 0,
+      "explanation": "Diffusion is passive and continues until equilibrium is reached.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_040",
+      "text": "Active transport differs from diffusion because it:",
+      "options": [
+        "moves substances against the concentration gradient using energy",
+        "requires no carrier proteins",
+        "occurs only in plants",
+        "never uses ATP"
+      ],
+      "correct_index": 0,
+      "explanation": "Pumps such as the sodium-potassium pump spend ATP to move solutes uphill.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_041",
+      "text": "When a cell is placed in a hypertonic solution:",
+      "options": [
+        "water leaves the cell and it shrinks",
+        "water enters and the cell swells",
+        "there is no net movement",
+        "the cell divides"
+      ],
+      "correct_index": 0,
+      "explanation": "The higher solute concentration outside draws water out by osmosis.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_042",
+      "text": "Plasmolysis in plant cells occurs when:",
+      "options": [
+        "the cell membrane pulls away from the cell wall in a hypertonic solution",
+        "the cell takes in too much water",
+        "the wall dissolves",
+        "chloroplasts leave the cell"
+      ],
+      "correct_index": 0,
+      "explanation": "Loss of turgor makes the plant wilt; the reverse is deplasmolysis.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_043",
+      "text": "When a cell is in an isotonic solution:",
+      "options": [
+        "there is no net movement of water and the cell stays the same",
+        "the cell bursts",
+        "the cell shrinks",
+        "water flows in continuously"
+      ],
+      "correct_index": 0,
+      "explanation": "Water still crosses the membrane, but equally in both directions.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_044",
+      "text": "Turgor pressure makes plant cells firm and helps:",
+      "options": [
+        "herbaceous plants keep upright",
+        "roots digest food",
+        "leaves digest insects",
+        "flowers move to light"
+      ],
+      "correct_index": 0,
+      "explanation": "Water-filled vacuoles push the cytoplasm against the wall, providing support.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_045",
+      "text": "The process by which a cell engulfs large particles into vesicles is called:",
+      "options": [
+        "endocytosis",
+        "exocytosis",
+        "diffusion",
+        "plasmolysis"
+      ],
+      "correct_index": 0,
+      "explanation": "White blood cells use endocytosis to engulf pathogens; exocytosis expels materials.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_046",
+      "text": "The organelle responsible for modifying, packaging and secreting proteins is the:",
+      "options": [
+        "Golgi apparatus",
+        "Ribosome",
+        "Lysosome",
+        "Vacuole"
+      ],
+      "correct_index": 0,
+      "explanation": "Packages arrive in vesicles from the ER and are sorted for delivery.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_047",
+      "text": "Lysosomes are called 'suicide bags' because:",
+      "options": [
+        "they contain digestive enzymes that can break down the cell itself",
+        "they produce steroids",
+        "they synthesize proteins",
+        "they capture sunlight"
+      ],
+      "correct_index": 0,
+      "explanation": "Ruptured lysosomes autodigest damaged tissue or the whole cell.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_048",
+      "text": "Rough endoplasmic reticulum is 'rough' because it is studded with:",
+      "options": [
+        "ribosomes",
+        "lipids",
+        "flagella",
+        "centrioles"
+      ],
+      "correct_index": 0,
+      "explanation": "Bound ribosomes make it synthesize and fold proteins for export.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_049",
+      "text": "Smooth endoplasmic reticulum is mainly involved in:",
+      "options": [
+        "lipid synthesis and detoxification",
+        "protein glycosylation only",
+        "ATP production",
+        "photosynthesis"
+      ],
+      "correct_index": 0,
+      "explanation": "It lacks ribosomes and specializes in lipids and detox enzymes, e.g. in liver cells.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_050",
+      "text": "The large central vacuole of plant cells mainly stores:",
+      "options": [
+        "water, sap and wastes, helping maintain turgor",
+        "proteins for export",
+        "chlorophyll only",
+        "digested food"
+      ],
+      "correct_index": 0,
+      "explanation": "It can occupy most of a mature plant cell's volume.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_051",
+      "text": "The jelly-like substance filling the cell in which organelles are suspended is the:",
+      "options": [
+        "cytoplasm",
+        "nucleolus",
+        "vacuole",
+        "centriole"
+      ],
+      "correct_index": 0,
+      "explanation": "Cytosol plus organelles make up the cytoplasm where reactions occur.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_052",
+      "text": "Ribosomes are assembled inside the:",
+      "options": [
+        "nucleolus",
+        "Golgi apparatus",
+        "smooth ER",
+        "centrosome"
+      ],
+      "correct_index": 0,
+      "explanation": "The nucleolus transcribes rRNA and builds ribosomal subunits.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_053",
+      "text": "Nuclear pores allow:",
+      "options": [
+        "traffic of molecules such as RNA and proteins between nucleus and cytoplasm",
+        "water only to leave",
+        "chromosomes to escape",
+        "light to enter"
+      ],
+      "correct_index": 0,
+      "explanation": "The double nuclear envelope is perforated for controlled exchange.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_054",
+      "text": "The stacks of thylakoids inside a chloroplast are called:",
+      "options": [
+        "grana",
+        "cristae",
+        "cisternae",
+        "golgi vesicles"
+      ],
+      "correct_index": 0,
+      "explanation": "Grana house the pigments of the light-dependent reactions; cristae belong to mitochondria.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_055",
+      "text": "Centrioles, involved in animal cell division, are found in the:",
+      "options": [
+        "centrosome",
+        "nucleolus",
+        "vacuole",
+        "cell wall"
+      ],
+      "correct_index": 0,
+      "explanation": "They organize the mitotic spindle in animal cells.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_056",
+      "text": "Glucose is classified as a:",
+      "options": [
+        "monosaccharide",
+        "disaccharide",
+        "polysaccharide",
+        "triglyceride"
+      ],
+      "correct_index": 0,
+      "explanation": "It is the simplest sugar and a primary respiratory substrate.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_057",
+      "text": "Sucrose and lactose belong to the carbohydrate group called:",
+      "options": [
+        "disaccharides",
+        "monosaccharides",
+        "polysaccharides",
+        "steroids"
+      ],
+      "correct_index": 0,
+      "explanation": "Two monosaccharides joined by a glycosidic bond form a disaccharide.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_058",
+      "text": "Starch, glycogen and cellulose belong to the class of carbohydrates called:",
+      "options": [
+        "polysaccharides",
+        "monosaccharides",
+        "lipids",
+        "nucleotides"
+      ],
+      "correct_index": 0,
+      "explanation": "They are long chains of glucose units.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_059",
+      "text": "The storage polysaccharide in animals, mainly in liver and muscle, is:",
+      "options": [
+        "glycogen",
+        "starch",
+        "cellulose",
+        "chitin"
+      ],
+      "correct_index": 0,
+      "explanation": "Animals store glucose as glycogen; plants use starch.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_060",
+      "text": "The structural polysaccharide that forms plant cell walls is:",
+      "options": [
+        "cellulose",
+        "glycogen",
+        "starch",
+        "chitin"
+      ],
+      "correct_index": 0,
+      "explanation": "Cellulose fibres give high tensile strength; chitin builds fungal walls and insect exoskeletons.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_061",
+      "text": "A triglyceride molecule is formed from:",
+      "options": [
+        "one glycerol and three fatty acids",
+        "three glycerols and one fatty acid",
+        "amino acids and glucose",
+        "two nucleotides"
+      ],
+      "correct_index": 0,
+      "explanation": "Esterification joins them, releasing water.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_062",
+      "text": "Phospholipids are a major component of:",
+      "options": [
+        "cell membranes",
+        "bone matrix",
+        "haemoglobin",
+        "enzymes"
+      ],
+      "correct_index": 0,
+      "explanation": "Their dual-affinity tails make the lipid bilayer possible.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_063",
+      "text": "Haemoglobin, which transports oxygen in blood, is an example of a protein functioning in:",
+      "options": [
+        "transport",
+        "immunity",
+        "contraction",
+        "hormonal signalling"
+      ],
+      "correct_index": 0,
+      "explanation": "Proteins also act as enzymes, antibodies and structural materials like collagen.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_064",
+      "text": "A nucleotide is composed of:",
+      "options": [
+        "a pentose sugar, a phosphate group and a nitrogenous base",
+        "glycerol and fatty acids",
+        "amino acids only",
+        "glucose and fructose"
+      ],
+      "correct_index": 0,
+      "explanation": "Nucleotides link into the sugar-phosphate backbone of nucleic acids.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_065",
+      "text": "The sugar found in RNA differs from that in DNA because RNA contains:",
+      "options": [
+        "ribose instead of deoxyribose",
+        "deoxyribose instead of ribose",
+        "no sugar",
+        "glucose"
+      ],
+      "correct_index": 0,
+      "explanation": "The missing oxygen at carbon 2 makes DNA more chemically stable.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_066",
+      "text": "Which nitrogenous base is found in RNA but not in DNA?",
+      "options": [
+        "Uracil",
+        "Thymine",
+        "Adenine",
+        "Cytosine"
+      ],
+      "correct_index": 0,
+      "explanation": "In RNA uracil replaces thymine and pairs with adenine.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_067",
+      "text": "Benedict's test is used to detect:",
+      "options": [
+        "reducing sugars such as glucose, turning brick-red on heating",
+        "proteins, turning purple",
+        "starch, turning blue-black",
+        "lipids, forming a milky layer"
+      ],
+      "correct_index": 0,
+      "explanation": "Copper sulfate is reduced by reducing sugars in hot alkaline solution.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_068",
+      "text": "The Biuret test turns violet/lilac in the presence of:",
+      "options": [
+        "proteins",
+        "glucose",
+        "starch",
+        "fats"
+      ],
+      "correct_index": 0,
+      "explanation": "Copper ions complex with peptide bonds in alkaline solution.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_069",
+      "text": "The emulsion test for lipids produces:",
+      "options": [
+        "a milky white emulsion when ethanol extract is added to water",
+        "a blue-black colour",
+        "a brick-red precipitate",
+        "a violet colour"
+      ],
+      "correct_index": 0,
+      "explanation": "Fats dissolve in ethanol then scatter light as a cloudy suspension in water.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_070",
+      "text": "Enzymes speed up reactions by lowering the:",
+      "options": [
+        "activation energy",
+        "temperature of the cell",
+        "energy of the products",
+        "pH of the substrate"
+      ],
+      "correct_index": 0,
+      "explanation": "They provide an alternative pathway requiring less energy input.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_071",
+      "text": "The region of an enzyme where the substrate binds is called the:",
+      "options": [
+        "active site",
+        "allosteric site only",
+        "inhibitor pocket",
+        "cofactor"
+      ],
+      "correct_index": 0,
+      "explanation": "Its shape and chemistry give the enzyme its specificity.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_072",
+      "text": "The induced fit model of enzyme action states that:",
+      "options": [
+        "the active site changes shape slightly to fit the substrate",
+        "the active site is rigid and exactly complementary",
+        "enzymes need no substrate",
+        "substrates change into enzymes"
+      ],
+      "correct_index": 0,
+      "explanation": "Lock-and-key is the older, more rigid model.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_073",
+      "text": "At very high temperatures most enzymes:",
+      "options": [
+        "denature as their active site loses shape",
+        "work faster forever",
+        "become substrates",
+        "turn into vitamins"
+      ],
+      "correct_index": 0,
+      "explanation": "Heat breaks the bonds holding the enzyme's tertiary structure.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_074",
+      "text": "Pepsin, a stomach protease, works best at an acidic pH because:",
+      "options": [
+        "each enzyme has an optimum pH suited to its location",
+        "all enzymes need pH 2",
+        "acid denatures every enzyme",
+        "pepsin needs no specific pH"
+      ],
+      "correct_index": 0,
+      "explanation": "Intestinal enzymes like trypsin prefer alkaline conditions.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_075",
+      "text": "A competitive inhibitor affects an enzyme by:",
+      "options": [
+        "competing with the substrate for the active site",
+        "destroying the substrate",
+        "raising the temperature",
+        "binding permanently to any site"
+      ],
+      "correct_index": 0,
+      "explanation": "Its shape resembles the substrate; excess substrate can outcompete it.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_076",
+      "text": "Most enzymes are named with the suffix:",
+      "options": [
+        "-ase",
+        "-ose",
+        "-in only",
+        "-gen"
+      ],
+      "correct_index": 0,
+      "explanation": "Amylase, protease and lipase end in -ase; sugars end in -ose.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_077",
+      "text": "Enzymes are said to be reusable because:",
+      "options": [
+        "they are not consumed in the reactions they catalyze",
+        "they are built from fats",
+        "they never change shape",
+        "they work only once"
+      ],
+      "correct_index": 0,
+      "explanation": "One enzyme molecule can process many substrate molecules.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_078",
+      "text": "The lock-and-key model describes enzyme specificity as:",
+      "options": [
+        "an active site exactly complementary to the substrate",
+        "a flexible site moulded by the substrate",
+        "a site that binds anything",
+        "an inactive site"
+      ],
+      "correct_index": 0,
+      "explanation": "The model predates induced fit and explains specificity simply.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_079",
+      "text": "Non-protein helpers that some enzymes require to function are called:",
+      "options": [
+        "cofactors or coenzymes",
+        "substrates",
+        "products",
+        "inhibitors"
+      ],
+      "correct_index": 0,
+      "explanation": "Metal ions act as cofactors; vitamin-derived coenzymes assist many enzymes.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_080",
+      "text": "The raw materials of photosynthesis are:",
+      "options": [
+        "carbon dioxide and water",
+        "oxygen and glucose",
+        "glucose and light",
+        "nitrate and sugar"
+      ],
+      "correct_index": 0,
+      "explanation": "Light energy captured by chlorophyll drives their conversion.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_081",
+      "text": "The products of photosynthesis are:",
+      "options": [
+        "glucose and oxygen",
+        "carbon dioxide and water",
+        "ATP only",
+        "nitrogen and water"
+      ],
+      "correct_index": 0,
+      "explanation": "Plants store the glucose as starch or convert it to other compounds.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_082",
+      "text": "Which of these does NOT affect the rate of photosynthesis?",
+      "options": [
+        "The colour of the grow bag",
+        "Light intensity",
+        "Carbon dioxide concentration",
+        "Temperature"
+      ],
+      "correct_index": 0,
+      "explanation": "Limiting factors include light, CO2 and temperature.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_083",
+      "text": "The balanced equation for photosynthesis is:",
+      "options": [
+        "6CO2 + 6H2O -> C6H12O6 + 6O2",
+        "C6H12O6 + 6O2 -> 6CO2 + 6H2O",
+        "6O2 + 6H2O -> C6H12O6 + 6CO2",
+        "CO2 + H2O -> C6H12O6 + O2"
+      ],
+      "correct_index": 0,
+      "explanation": "The reverse equation summarizes aerobic respiration.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_084",
+      "text": "Glycolysis, the breakdown of glucose to pyruvate, occurs in the:",
+      "options": [
+        "cytoplasm",
+        "mitochondrial matrix",
+        "nucleus",
+        "chloroplast"
+      ],
+      "correct_index": 0,
+      "explanation": "It yields a small net ATP gain with or without oxygen.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_085",
+      "text": "Fermentation by yeast produces:",
+      "options": [
+        "ethanol and carbon dioxide",
+        "lactic acid only",
+        "oxygen and glucose",
+        "urea"
+      ],
+      "correct_index": 0,
+      "explanation": "This is used in baking (CO2 raises dough) and brewing.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_086",
+      "text": "Intense exercise can make muscles produce lactic acid because:",
+      "options": [
+        "oxygen supply is insufficient for aerobic respiration",
+        "the muscles have no mitochondria",
+        "glucose is absent",
+        "the blood is too cold"
+      ],
+      "correct_index": 0,
+      "explanation": "Anaerobic respiration breaks down glucose incompletely, causing cramps and oxygen debt.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_087",
+      "text": "During interphase the cell:",
+      "options": [
+        "grows and replicates its DNA",
+        "divides into two",
+        "condenses its chromosomes",
+        "separates chromatids"
+      ],
+      "correct_index": 0,
+      "explanation": "Interphase (G1, S, G2) prepares the cell; DNA copying happens in S phase.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_088",
+      "text": "During metaphase of mitosis, chromosomes:",
+      "options": [
+        "align at the equator of the cell",
+        "separate to opposite poles",
+        "nucleus re-forms",
+        "DNA replicates"
+      ],
+      "correct_index": 0,
+      "explanation": "Spindle fibres hold them at the metaphase plate.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_089",
+      "text": "Anaphase is characterized by:",
+      "options": [
+        "splitting of centromeres and separation of chromatids to opposite poles",
+        "chromosome alignment at the centre",
+        "nuclear envelope breakdown",
+        "cytoplasm division"
+      ],
+      "correct_index": 0,
+      "explanation": "Sister chromatids are pulled apart by shortening spindle fibres.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_090",
+      "text": "Cytokinesis is the division of the:",
+      "options": [
+        "cytoplasm into two daughter cells",
+        "nucleus",
+        "nuclear membrane",
+        "chromosomes"
+      ],
+      "correct_index": 0,
+      "explanation": "It usually follows mitosis, completing cell splitting.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_091",
+      "text": "Meiosis differs from mitosis in that it produces:",
+      "options": [
+        "four haploid daughter cells from one parent cell",
+        "two diploid identical cells",
+        "four diploid cells",
+        "two haploid cells only"
+      ],
+      "correct_index": 0,
+      "explanation": "Two successive divisions halve the chromosome number.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_092",
+      "text": "The exchange of genetic material between homologous chromosomes during meiosis is called:",
+      "options": [
+        "crossing over",
+        "replication",
+        "transcription",
+        "mutation"
+      ],
+      "correct_index": 0,
+      "explanation": "It occurs in prophase I and creates new combinations of alleles.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_093",
+      "text": "A normal human body cell contains how many chromosomes?",
+      "options": [
+        "46 (23 pairs)",
+        "23",
+        "48",
+        "92"
+      ],
+      "correct_index": 0,
+      "explanation": "Gametes carry 23 chromosomes each, restored to 46 at fertilization.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_094",
+      "text": "Gregor Mendel is called the father of genetics because of his work with:",
+      "options": [
+        "garden pea plants",
+        "fruit flies",
+        "moths",
+        " mice"
+      ],
+      "correct_index": 0,
+      "explanation": "His careful crosses established the fundamental laws of inheritance.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_095",
+      "text": "An allele that is expressed in the presence of another allele is called:",
+      "options": [
+        "dominant",
+        "recessive",
+        "sex-linked",
+        "mutant only"
+      ],
+      "correct_index": 0,
+      "explanation": "It masks the recessive allele in heterozygotes.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_096",
+      "text": "An organism with two identical alleles for a trait (e.g. TT) is described as:",
+      "options": [
+        "homozygous",
+        "heterozygous",
+        "hemizygous",
+        "polygenic"
+      ],
+      "correct_index": 0,
+      "explanation": "Heterozygous means two different alleles, e.g. Tt.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_097",
+      "text": "In a monohybrid cross between two heterozygotes (Tt x Tt), the expected phenotype ratio in the F2 generation is:",
+      "options": [
+        "3 dominant : 1 recessive",
+        "1 : 1",
+        "9 : 3 : 3 : 1",
+        "all dominant"
+      ],
+      "correct_index": 0,
+      "explanation": "The genotypic ratio is 1 TT : 2 Tt : 1 tt.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_098",
+      "text": "A checkerboard diagram used to predict the genotypes of offspring is called a:",
+      "options": [
+        "Punnett square",
+        "Koch plate",
+        "Petri dish",
+        "gel electrophoresis chart"
+      ],
+      "correct_index": 0,
+      "explanation": "It lists all possible allele combinations from two parents.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_099",
+      "text": "A test cross is performed by crossing an organism of dominant phenotype with:",
+      "options": [
+        "a homozygous recessive one",
+        "another heterozygote",
+        "its own parent",
+        "a different species"
+      ],
+      "correct_index": 0,
+      "explanation": "Recessive offspring reveal whether the dominant parent is TT or Tt.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_100",
+      "text": "Mendel's law of segregation states that:",
+      "options": [
+        "allele pairs separate during gamete formation",
+        "all traits blend permanently",
+        "genes are linked on one chromosome only",
+        "environment determines genotype"
+      ],
+      "correct_index": 0,
+      "explanation": "Each gamete receives only one allele of each pair.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_101",
+      "text": "The ABO blood group system, where both A and B antigens can appear together, is an example of:",
+      "options": [
+        "codominance",
+        "complete dominance",
+        "incomplete dominance",
+        "sex-linkage"
+      ],
+      "correct_index": 0,
+      "explanation": "I(A) and I(B) are codominant while i is recessive.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_102",
+      "text": "Haemophilia and red-green colour blindness are examples of:",
+      "options": [
+        "sex-linked traits carried on the X chromosome",
+        "autosomal dominant traits",
+        "blood group traits",
+        "mitochondrial diseases only"
+      ],
+      "correct_index": 0,
+      "explanation": "Males are more often affected because they have only one X.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_103",
+      "text": "A sudden permanent change in the DNA sequence of a gene is called a:",
+      "options": [
+        "mutation",
+        "crossing over",
+        "disomic shift",
+        "translation"
+      ],
+      "correct_index": 0,
+      "explanation": "Mutations may be beneficial, neutral or harmful; they are the source of new alleles.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_104",
+      "text": "DNA replication is described as semi-conservative because:",
+      "options": [
+        "each new molecule contains one original strand and one newly made strand",
+        "both strands are brand new",
+        "the molecule stays completely intact",
+        "only half the DNA copies"
+      ],
+      "correct_index": 0,
+      "explanation": "Complementary base pairing allows each strand to template the other.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_105",
+      "text": "The synthesis of mRNA from a DNA template in the nucleus is called:",
+      "options": [
+        "transcription",
+        "translation",
+        "replication",
+        "translocation"
+      ],
+      "correct_index": 0,
+      "explanation": "RNA polymerase builds the messenger carrying the code to ribosomes.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_106",
+      "text": "Translation occurs at the:",
+      "options": [
+        "ribosome, where mRNA code is assembled into a polypeptide",
+        "nucleus",
+        "Golgi apparatus",
+        "mitochondrion only"
+      ],
+      "correct_index": 0,
+      "explanation": "tRNA molecules deliver amino acids according to codon-anticodon pairing.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_107",
+      "text": "Transfer RNA (tRNA) functions by:",
+      "options": [
+        "carrying amino acids and matching its anticodon to the mRNA codon",
+        "making up ribosomes",
+        "unwinding DNA",
+        "splicing genes"
+      ],
+      "correct_index": 0,
+      "explanation": "Each tRNA carries a specific amino acid.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_108",
+      "text": "The start codon AUG codes for which amino acid?",
+      "options": [
+        "Methionine",
+        "Leucine",
+        "Stop",
+        "Tryptophan"
+      ],
+      "correct_index": 0,
+      "explanation": "AUG also sets the reading frame; UAA, UAG and UGA are stop codons.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_109",
+      "text": "The central dogma of molecular biology describes the flow:",
+      "options": [
+        "DNA -> RNA -> protein",
+        "protein -> RNA -> DNA",
+        "RNA -> DNA -> protein",
+        "protein -> DNA -> RNA"
+      ],
+      "correct_index": 0,
+      "explanation": "Replication, transcription and translation summarize gene expression.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_110",
+      "text": "Darwin's theory of evolution by natural selection was based in part on observations made during the voyage of the:",
+      "options": [
+        "Beagle",
+        "Endeavour",
+        "Challenger",
+        "Fram"
+      ],
+      "correct_index": 0,
+      "explanation": "On the Origin of Species (1859) explained adaptation without conscious design.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_111",
+      "text": "Natural selection means that individuals:",
+      "options": [
+        "better suited to their environment survive and reproduce more",
+        "that try hardest evolve during life",
+        "that are largest always win",
+        "change deliberately into new species"
+      ],
+      "correct_index": 0,
+      "explanation": "Heritable variation plus differential reproduction drives the change.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_112",
+      "text": "Preserved remains, impressions or traces of ancient organisms found in strata are:",
+      "options": [
+        "fossils",
+        "artefacts",
+        "castings",
+        "sediments only"
+      ],
+      "correct_index": 0,
+      "explanation": "Fossils document transitional forms and past life.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_113",
+      "text": "The forelimbs of humans, whales and bats share the same bone plan but serve different uses. Such structures are:",
+      "options": [
+        "homologous, evidence of divergent evolution",
+        "analogous, evidence of convergent evolution",
+        "vestigial organs",
+        "pathologies"
+      ],
+      "correct_index": 0,
+      "explanation": "Common ancestry explains the shared blueprint.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_114",
+      "text": "Bird wings and insect wings both enable flight but evolved separately; they are:",
+      "options": [
+        "analogous structures",
+        "homologous structures",
+        "vestigial organs",
+        "reproductive structures"
+      ],
+      "correct_index": 0,
+      "explanation": "Convergent evolution produces similar solutions from different origins.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_115",
+      "text": "The human appendix and the pelvic bones of whales are examples of:",
+      "options": [
+        "vestigial organs",
+        "homologous useful organs",
+        "adaptive structures",
+        "mutually symbiotic organs"
+      ],
+      "correct_index": 0,
+      "explanation": "Vestigial structures are reduced remnants of organs that were useful in ancestors.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_116",
+      "text": "The breeding of dogs, cattle and crops by humans to enhance desired traits is called:",
+      "options": [
+        "artificial selection",
+        "natural selection",
+        "genetic drift",
+        "bottleneck effect"
+      ],
+      "correct_index": 0,
+      "explanation": "Darwin used pigeon and poultry breeding as an analogy for selection.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_117",
+      "text": "Lamarck's idea that traits acquired during life (like a stretched giraffe's neck) are inherited was:",
+      "options": [
+        "rejected because acquired traits do not change gamete DNA",
+        "accepted as the main mechanism",
+        "proved by Mendel's peas",
+        "used to explain fossils"
+      ],
+      "correct_index": 0,
+      "explanation": "Modern synthesis relies on heritable genetic variation, not acquired changes.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_118",
+      "text": "Louis Pasteur's swan-neck flask experiment disproved:",
+      "options": [
+        "spontaneous generation (abiogenesis of life from non-life)",
+        "cell theory",
+        "biogenesis",
+        "natural selection"
+      ],
+      "correct_index": 0,
+      "explanation": "Broth stayed sterile until dust-borne microbes reached it.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_119",
+      "text": "The Oparin-Haldane hypothesis proposed that life began from:",
+      "options": [
+        "organic molecules formed in the primitive atmosphere - a 'hot dilute soup'",
+        "space rocks only",
+        "sudden creation events",
+        "existing fish"
+      ],
+      "correct_index": 0,
+      "explanation": "Early reducing atmosphere allowed abiotic synthesis of organics.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_120",
+      "text": "The Miller-Urey experiment supported prebiotic chemistry by:",
+      "options": [
+        "producing amino acids from methane, ammonia, hydrogen and water with sparks",
+        "creating the first cell",
+        "disproving biogenesis",
+        "sequencing DNA"
+      ],
+      "correct_index": 0,
+      "explanation": "Sparks simulated lightning in the early Earth atmosphere.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_121",
+      "text": "Carl Linnaeus is honoured as the father of taxonomy mainly for developing:",
+      "options": [
+        "binomial nomenclature",
+        "the theory of evolution",
+        "the cell theory",
+        "the microscope"
+      ],
+      "correct_index": 0,
+      "explanation": "His Systema Naturae standardized two-name species naming.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_122",
+      "text": "In correct binomial notation, the genus name is:",
+      "options": [
+        "capitalized and italicized, species lowercase",
+        "always capitalized",
+        "never italicized",
+        "written only in the local language"
+      ],
+      "correct_index": 0,
+      "explanation": "E.g. Homo sapiens - genus Homo, species sapiens.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_123",
+      "text": "The correct sequence of taxonomic categories from broadest to narrowest is:",
+      "options": [
+        "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+        "Species, Genus, Family, Order, Class, Phylum, Kingdom",
+        "Phylum, Kingdom, Class, Species, Order, Family, Genus",
+        "Class, Kingdom, Order, Phylum, Family, Genus, Species"
+      ],
+      "correct_index": 0,
+      "explanation": "Each level groups the one below it.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_124",
+      "text": "The five-kingdom classification was proposed by:",
+      "options": [
+        "R.H. Whittaker",
+        "Carolus Linnaeus",
+        "Charles Darwin",
+        "Ernst Haeckel"
+      ],
+      "correct_index": 0,
+      "explanation": "It separated Monera, Protista, Fungi, Plantae and Animalia by cell structure and nutrition.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_125",
+      "text": "Fungi differ from plants because they:",
+      "options": [
+        "have chitin cell walls and cannot photosynthesize",
+        "are prokaryotes",
+        "contain chlorophyll",
+        "make their own food"
+      ],
+      "correct_index": 0,
+      "explanation": "They absorb nutrients as saprophytes or parasites.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_126",
+      "text": "Bacterial cell walls are mainly made of:",
+      "options": [
+        "peptidoglycan",
+        "cellulose",
+        "chitin",
+        "lignin"
+      ],
+      "correct_index": 0,
+      "explanation": "This distinguishes them from plants (cellulose) and fungi (chitin).",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_127",
+      "text": "Viruses are considered on the border of living things because they:",
+      "options": [
+        "are not metabolically active and can only reproduce inside host cells",
+        "are always helpful",
+        "have their own ribosomes",
+        "grow on ordinary nutrient agar"
+      ],
+      "correct_index": 0,
+      "explanation": "Outside a host a virus is an inert particle.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_128",
+      "text": "Xylem tissue transports:",
+      "options": [
+        "water and mineral salts from roots to leaves",
+        "food from leaves to storage organs",
+        "hormones only",
+        "oxygen from leaves to roots only"
+      ],
+      "correct_index": 0,
+      "explanation": "Dead, hollow, lignified cells form continuous tubes.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_129",
+      "text": "Translocation of manufactured food (sucrose) in phloem moves:",
+      "options": [
+        "from sources such as leaves to sinks such as roots and fruits",
+        "upwards only through xylem",
+        "from soil to roots",
+        "equally in all directions at random"
+      ],
+      "correct_index": 0,
+      "explanation": "Pressure flow driven by ATP powers the movement.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_130",
+      "text": "Transpiration is the loss of:",
+      "options": [
+        "water vapour from aerial parts of a plant, mainly leaves",
+        "oxygen at night",
+        "glucose in fruits",
+        "mineral salts in stems"
+      ],
+      "correct_index": 0,
+      "explanation": "It cools the plant and helps pull the transpiration stream upward.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_131",
+      "text": "Root hair cells are adapted for absorption because they:",
+      "options": [
+        "provide a large surface area in contact with soil water",
+        "contain chlorophyll",
+        "pump sugar into the soil",
+        "have thick waterproof walls"
+      ],
+      "correct_index": 0,
+      "explanation": "Thin walls and dense cytoplasm shorten the absorption pathway.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_132",
+      "text": "Stomata are bounded by guard cells which control:",
+      "options": [
+        "gas exchange and water loss by opening and closing the pore",
+        "water uptake from soil",
+        "pollination",
+        "seed dispersal"
+      ],
+      "correct_index": 0,
+      "explanation": "Guard cells swell to open and shrink to close the stomatal pore.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_133",
+      "text": "A relationship in which both organisms benefit, such as bees and flowering plants, is:",
+      "options": [
+        "mutualism",
+        "commensalism",
+        "parasitism",
+        "predation"
+      ],
+      "correct_index": 0,
+      "explanation": "The bee gets nectar while the plant gets pollination.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_134",
+      "text": "Commensalism is a relationship where:",
+      "options": [
+        "one organism benefits while the other is neither helped nor harmed",
+        "both benefit",
+        "one is harmed",
+        "both compete"
+      ],
+      "correct_index": 0,
+      "explanation": "Barnacles riding on whales is a classic example.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_135",
+      "text": "Tapeworms living in the intestine and absorbing digested food represent:",
+      "options": [
+        "parasitism",
+        "mutualism",
+        "commensalism",
+        "competition"
+      ],
+      "correct_index": 0,
+      "explanation": "The parasite benefits at the host's expense.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_136",
+      "text": "Only about ten percent of energy passes from one trophic level to the next because:",
+      "options": [
+        "most energy is lost as heat and in life processes",
+        "producers eat consumers",
+        "energy is destroyed",
+        "decomposers block transfer"
+      ],
+      "correct_index": 0,
+      "explanation": "This explains why food chains are usually short.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_137",
+      "text": "The pyramid of energy in an ecosystem is always upright because:",
+      "options": [
+        "energy decreases at each successive trophic level",
+        "producers are always few",
+        "decomposers add energy",
+        "herbivores are larger than plants"
+      ],
+      "correct_index": 0,
+      "explanation": "Unlike pyramids of number or biomass, energy pyramids cannot be inverted.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_138",
+      "text": "The increase in concentration of harmful chemicals like DDT along a food chain is called:",
+      "options": [
+        "biomagnification",
+        "bioaccumulation in one organism only",
+        "eutrophication",
+        "mineralization"
+      ],
+      "correct_index": 0,
+      "explanation": "Top predators such as birds of prey suffer eggshell thinning.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_139",
+      "text": "Colonization of a completely new habitat such as bare rock by pioneer species like lichens is:",
+      "options": [
+        "primary succession",
+        "secondary succession",
+        "climax community only",
+        "plagioclimax"
+      ],
+      "correct_index": 0,
+      "explanation": "Soil forms slowly, then grasses, shrubs and trees follow.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_140",
+      "text": "Ecological succession in an area where soil already exists, such as after a bush fire, is called:",
+      "options": [
+        "secondary succession",
+        "primary succession",
+        "autotrophic succession",
+        "pioneer succession"
+      ],
+      "correct_index": 0,
+      "explanation": "It proceeds faster because soil, seeds and roots remain.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_141",
+      "text": "In the carbon cycle, carbon dioxide is returned to the atmosphere mainly by:",
+      "options": [
+        "respiration, decomposition and combustion",
+        "photosynthesis only",
+        "rainfall",
+        "rock weathering only"
+      ],
+      "correct_index": 0,
+      "explanation": "Photosynthesis removes CO2; burning fossil fuels adds extra, driving global warming.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_142",
+      "text": "Rhizobium bacteria in the root nodules of legumes convert atmospheric nitrogen into:",
+      "options": [
+        "ammonia/compounds plants can use (nitrogen fixation)",
+        "nitrates directly for all plants",
+        "urea for animals",
+        "nitrous oxide only"
+      ],
+      "correct_index": 0,
+      "explanation": "Plants absorb nitrogen as nitrates; decomposers and fixation keep the cycle going.",
+      "difficulty": 2
+    },
+    {
+      "id": "bio101_143",
+      "text": "The entry of fertilizers into water bodies causing algal blooms and fish deaths is:",
+      "options": [
+        "eutrophication",
+        "biomagnification",
+        "acidification only",
+        "desertification"
+      ],
+      "correct_index": 0,
+      "explanation": "Decomposing algae strip oxygen, suffocating aquatic life.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_144",
+      "text": "The enhanced greenhouse effect is caused mainly by increased atmospheric:",
+      "options": [
+        "carbon dioxide and methane trapping heat",
+        "oxygen loss",
+        "nitrogen gain",
+        "dust cooling"
+      ],
+      "correct_index": 0,
+      "explanation": "Burning fuels and deforestation raise greenhouse gas concentrations.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_145",
+      "text": "Red blood cells are adapted for oxygen transport because they:",
+      "options": [
+        "contain haemoglobin and lack a nucleus in humans, leaving more room for haemoglobin",
+        "are the largest cells",
+        "have many nuclei",
+        "contain chlorophyll"
+      ],
+      "correct_index": 0,
+      "explanation": "Their biconcave shape also increases surface area.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_146",
+      "text": "Platelets (thrombocytes) are blood components mainly concerned with:",
+      "options": [
+        "blood clotting to stop bleeding",
+        "oxygen transport",
+        "fighting infection",
+        "digestion"
+      ],
+      "correct_index": 0,
+      "explanation": "They release chemicals that start the clotting cascade.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_147",
+      "text": "The human heart has how many chambers?",
+      "options": [
+        "Four - two atria and two ventricles",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "correct_index": 0,
+      "explanation": "Double circulation keeps oxygenated and deoxygenated blood separate.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_148",
+      "text": "The functional filtering unit of the kidney is the:",
+      "options": [
+        "nephron",
+        "neuron",
+        "alveolus",
+        "villus"
+      ],
+      "correct_index": 0,
+      "explanation": "Glomerular filtration followed by selective reabsorption forms urine.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_149",
+      "text": "Insulin, produced by the pancreas, lowers blood glucose by:",
+      "options": [
+        "promoting uptake of glucose into cells and its conversion to glycogen",
+        "raising blood sugar",
+        "destroying red cells",
+        "speeding adrenaline release"
+      ],
+      "correct_index": 0,
+      "explanation": "Glucagon has the opposite effect; both maintain homeostasis.",
+      "difficulty": 1
+    },
+    {
+      "id": "bio101_150",
+      "text": "Vaccination works because it:",
+      "options": [
+        "stimulates the immune system to make memory cells and antibodies without causing disease",
+        "kills all bacteria in the body",
+        "replaces the blood",
+        "invents new pathogens"
+      ],
+      "correct_index": 0,
+      "explanation": "Memory cells enable a fast, strong secondary response on real exposure.",
+      "difficulty": 1
     }
   ]
 }

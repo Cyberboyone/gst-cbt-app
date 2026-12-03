@@ -67,6 +67,1891 @@
       "correct_index": 1,
       "explanation": "The Trans-Saharan trade route facilitated the exchange of goods like gold, salt, and leather between West African kingdoms and North African traders.",
       "difficulty": 2
+    },
+    {
+      "id": "gst102_006",
+      "text": "The term 'acephalous' society, used to describe the pre-colonial Igbo, means:",
+      "options": [
+        "A society with a single centralized king",
+        "A society without a centralized head of government",
+        "A society organized into emirates",
+        "A society ruled by priests only"
+      ],
+      "correct_index": 1,
+      "explanation": "Acephalous societies have no single central authority; leadership was distributed among families, title holders and age groups.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_007",
+      "text": "The 1804 Fulani Jihad that created the Hausa-Fulani emirates was led by:",
+      "options": [
+        "Usman dan Fodio",
+        "Mallam Aminu Kano",
+        "Shehu Shagari",
+        "Sarkin Fodé"
+      ],
+      "correct_index": 0,
+      "explanation": "Usman dan Fodio launched the Jihad in 1804, uniting the Hausa city-states into the Sokoto Caliphate emirates.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_008",
+      "text": "In the Oyo Empire, the council of chiefs that could check the power of the Alaafin was the:",
+      "options": [
+        "Oyo Mesi",
+        "Ogboni",
+        "Ogun Chiefs",
+        "Iyabaje"
+      ],
+      "correct_index": 0,
+      "explanation": "The Oyo Mesi (including the Bashorun) appointed and could even impeach the Alaafin, acting as a check on royal power.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_009",
+      "text": "Which Yoruba institution served as a secret society that restrained the Alaafin from tyranny?",
+      "options": [
+        "The Ogboni",
+        "The Ere Ibinu",
+        "The Otun",
+        "The Osugbo of Benin"
+      ],
+      "correct_index": 0,
+      "explanation": "The Ogboni cult, representing ancestral and earth forces, could sanction even a king who broke custom.",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_010",
+      "text": "The Benin Kingdom is world-famous for its:",
+      "options": [
+        "Terracotta figures",
+        "Bronze and brass plaques and sculptures",
+        "Stone circles",
+        "Wooden masks of the Ijaw"
+      ],
+      "correct_index": 1,
+      "explanation": "Benin's court artists produced celebrated bronze/brass plaques and heads using the lost-wax casting technique.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_011",
+      "text": "The terracotta sculptures of the Nok culture are dated to approximately:",
+      "options": [
+        "The 9th century AD",
+        "Between 500 BC and AD 200",
+        "The 14th century AD",
+        "The 19th century AD"
+      ],
+      "correct_index": 1,
+      "explanation": "Nok terracottas from the Nok River area (Kaduna state) are among the oldest known sculptural art in West Africa.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_012",
+      "text": "The copper-alloy heads of Ife were produced mainly using which technique?",
+      "options": [
+        "Lost-wax casting",
+        "Clay modelling only",
+        "Stone carving",
+        "Weaving"
+      ],
+      "correct_index": 0,
+      "explanation": "Ife metalworkers cast copper-based alloy heads and figures by the lost-wax process, showing advanced metallurgy.",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_013",
+      "text": "Which of these peoples belongs to Nigeria's Middle Belt?",
+      "options": [
+        "The Tiv",
+        "The Yoruba",
+        "The Ijaw",
+        "The Nupe of the coast"
+      ],
+      "correct_index": 0,
+      "explanation": "The Tiv of Benue state are a classic Middle Belt group, situated between the northern and southern zones.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_014",
+      "text": "The Nupe of the Niger bend were historically renowned for:",
+      "options": [
+        "Iron-working and leather craft",
+        "Ship building",
+        "Gold mining",
+        "Whaling"
+      ],
+      "correct_index": 0,
+      "explanation": "Nupe centres like Bida were famed for iron smelting, weapons and fine leather goods.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_015",
+      "text": "The traditional main occupation of the Ijaw people of the Niger Delta is:",
+      "options": [
+        "Fishing",
+        "Desert trade",
+        "Rice farming on savannah",
+        "Herding cattle"
+      ],
+      "correct_index": 0,
+      "explanation": "Ijaw communities on rivers and creeks depend mainly on fishing and, in places, oil-related activities.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_016",
+      "text": "The payment made by a groom's family to the bride's family in many Nigerian cultures is called:",
+      "options": [
+        "Bride wealth (bride price)",
+        "Dowry",
+        "Ashanti gold",
+        "Sadaqa"
+      ],
+      "correct_index": 0,
+      "explanation": "Bride wealth seals marriage and legitimizes children; it is distinct from dowry, which moves with the bride in some Asian cultures.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_017",
+      "text": "The extended family system in traditional Nigerian society chiefly provides:",
+      "options": [
+        "Social security and support for members",
+        "A standing army",
+        "Foreign exchange",
+        "Religious worship only"
+      ],
+      "correct_index": 0,
+      "explanation": "Extended families care for members, settle disputes, educate children and provide welfare - a social safety net.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_018",
+      "text": "In African traditional society, proverbs are used mainly to:",
+      "options": [
+        "Convey wisdom and give indirect advice",
+        "Entertain children only",
+        "Record dates",
+        "Command the gods"
+      ],
+      "correct_index": 0,
+      "explanation": "Proverbs compress community wisdom and are used in palaver to advise, praise or correct without direct insult.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_019",
+      "text": "A major source of authority of pre-colonial traditional rulers was their:",
+      "options": [
+        "Religious/spiritual role",
+        "Control of the army",
+        "Ownership of all land by law",
+        "Election by youth groups"
+      ],
+      "correct_index": 0,
+      "explanation": "Many chiefs doubled as priest-kings or custodians of shrines, giving their rule sacred legitimacy.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_020",
+      "text": "The Igue festival, associated with the Oba of Benin, is celebrated mainly for:",
+      "options": [
+        "Purification and homage to the dead kings",
+        "Fishing",
+        "Harvest of yams only",
+        "Opening of schools"
+      ],
+      "correct_index": 0,
+      "explanation": "Igue is a Benin royal festival of purification, thanksgiving and veneration of ancestors.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_021",
+      "text": "The Argungu Fishing Festival is celebrated in:",
+      "options": [
+        "Kebbi state (north-west)",
+        "Rivers state",
+        "Enugu state",
+        "Kano city"
+      ],
+      "correct_index": 0,
+      "explanation": "Argungu, in Kebbi, hosts the annual cross-river fishing festival begun in the colonial era.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_022",
+      "text": "The Osun-Osogbo festival honours:",
+      "options": [
+        "The river goddess Osun",
+        "The god of iron",
+        "The yam harvest",
+        "The hunters"
+      ],
+      "correct_index": 0,
+      "explanation": "Osun-Osogbo, a UNESCO World Heritage site, celebrates the goddess of the Osun river and fertility.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_023",
+      "text": "The Durbar festival, with horses and pageantry, belongs to the:",
+      "options": [
+        "Hausa-Fulani emirates",
+        "Igbo republics",
+        "Efik kingdom",
+        "Ijaw fishing camps"
+      ],
+      "correct_index": 0,
+      "explanation": "Durbar is a northern cavalry tradition brought by the Fulani ruling class, still staged at emirate festivals.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_024",
+      "text": "The New Yam festival is celebrated mainly by the:",
+      "options": [
+        "Igbo",
+        "Hausa",
+        "Ijaw",
+        "Fulani herders"
+      ],
+      "correct_index": 0,
+      "explanation": "Yam is the staple of Igoland; the New Yam festival gives thanks for harvest and honours ancestors.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_025",
+      "text": "Cultural lag, a concept by W.F. Ogburn, occurs when:",
+      "options": [
+        "Material culture changes faster than non-material culture",
+        "All culture changes at once",
+        "Culture stops changing",
+        "Younger people reject technology"
+      ],
+      "correct_index": 0,
+      "explanation": "Ogburn described the gap between technology (material culture) and values/institutions (adaptive culture).",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_026",
+      "text": "The disorientation a person feels on entering an unfamiliar culture is called:",
+      "options": [
+        "Culture shock",
+        "Acculturation",
+        "Enculturation",
+        "Ethnocentrism"
+      ],
+      "correct_index": 0,
+      "explanation": "Culture shock is the anxiety of losing familiar signs and symbols of social intercourse in a new culture.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_027",
+      "text": "The spread of ideas, products and culture across borders through media, trade and migration is:",
+      "options": [
+        "Globalization",
+        "Urbanization",
+        "Industrialization",
+        "Federalism"
+      ],
+      "correct_index": 0,
+      "explanation": "Globalization links local cultures to world flows, spreading both opportunities and cultural pressures.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_028",
+      "text": "Which factor most threatens the survival of indigenous Nigerian languages?",
+      "options": [
+        "Dominance of global languages in school and media",
+        "Village settlement patterns",
+        "Use of proverbs",
+        "Traditional marriage"
+      ],
+      "correct_index": 0,
+      "explanation": "When pidgin/English dominate education and media, fewer children learn indigenous languages as first languages.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_029",
+      "text": "The agency charged with preserving museums, monuments and relics in Nigeria is the:",
+      "options": [
+        "National Commission for Museums and Monuments",
+        "NNPC",
+        "INEC",
+        "NASRS"
+      ],
+      "correct_index": 0,
+      "explanation": "NCMM manages federal museums and declares monuments, protecting Nigeria's tangible heritage.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_030",
+      "text": "The Sukur Cultural Landscape in Nigeria is recognized by UNESCO as a:",
+      "options": [
+        "World Heritage Site",
+        "Language",
+        "Currency union",
+        "Peace prize"
+      ],
+      "correct_index": 0,
+      "explanation": "Sukur (Adamawa), with its palace, shrines and terraced farms, was inscribed in 1999 as a UNESCO World Heritage Site.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_031",
+      "text": "Which Nigerian musician created the Afrobeat genre?",
+      "options": [
+        "Fela Kuti",
+        "King Sunny Ade",
+        "Winship",
+        "Christy Essien"
+      ],
+      "correct_index": 0,
+      "explanation": "Fela Anikulapo Kuti fused Yoruba music, highlife, jazz and funk into Afrobeat in the late 1960s.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_032",
+      "text": "Afrobeat characteristically blends Yoruba music and highlife with:",
+      "options": [
+        "Jazz, funk and chaka-chaka",
+        "Opera",
+        "Reggae only",
+        "Classical symphony"
+      ],
+      "correct_index": 0,
+      "explanation": "Fela's grooves layered big-band jazz/funk horn lines over Yoruba rhythmic patterns and percussive chaka-chaka.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_033",
+      "text": "In Yoruba traditional religion, the spiritual beings venerated between people and the supreme god Olodumare are:",
+      "options": [
+        "The orisa",
+        "The Alugenious",
+        "The Ndi Ishi",
+        "The Manes"
+      ],
+      "correct_index": 0,
+      "explanation": "Orisa (Sango, Ogun, Osun, Oya etc.) act as intermediaries and patrons in Yoruba religious life.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_034",
+      "text": "Among the Igbo, the supreme creator deity is called:",
+      "options": [
+        "Chukwu",
+        "Sango",
+        "Asase Yaa",
+        "Nyame"
+      ],
+      "correct_index": 0,
+      "explanation": "Chukwu (Chukwu Abiama) is the high god; lesser spirits and alusi (ancestral) spirits mediate his power.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_035",
+      "text": "Islam spread into Hausaland chiefly through:",
+      "options": [
+        "Trans-Saharan trade and scholars",
+        "Portuguese sailors",
+        "American missionaries",
+        "Chinese traders"
+      ],
+      "correct_index": 0,
+      "explanation": "Merchant-scholars crossing the Sahara brought Islam from the 11th century, completing its adoption via the 1804 Jihad.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_036",
+      "text": "Christianity made early headways in the Niger Delta mainly through:",
+      "options": [
+        "Christian missionaries",
+        "The Arab slave trade",
+        "The Royal Niger Company only",
+        "Turkish scholars"
+      ],
+      "correct_index": 0,
+      "explanation": "19th-century missionaries (e.g. the SMP church at Badagry later, Delta missions) established churches and schools in Delta lands.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_037",
+      "text": "Under indirect rule, colonial officers governed through:",
+      "options": [
+        "Existing traditional institutions and native authorities",
+        "Direct military administration",
+        "Elected local councils only",
+        "Mission stations only"
+      ],
+      "correct_index": 0,
+      "explanation": "Lugard's indirect rule used emirs and chieftaincy as 'native authorities' answerable to Residents.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_038",
+      "text": "Indirect rule was most fully implemented in:",
+      "options": [
+        "Northern Nigeria",
+        "Southern Nigeria",
+        "The Middle Belt",
+        "Lagos island"
+      ],
+      "correct_index": 0,
+      "explanation": "The emirates' centralized structure suited indirect rule; the south's acephalous systems resisted it.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_039",
+      "text": "The 1914 amalgamation joined:",
+      "options": [
+        "The Northern and Southern Protectorates",
+        "Nigeria and Ghana",
+        "Regions 1-4",
+        "Biafra and Nigeria"
+      ],
+      "correct_index": 0,
+      "explanation": "Lord Lugard amalgamated the two protectorates on 1 January 1914 for administrative and economic unity.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_040",
+      "text": "Colonial economic policy in Nigeria was designed mainly to:",
+      "options": [
+        "Supply raw materials to Britain and buy its goods",
+        "Industrialize Nigeria",
+        "Fix local wages",
+        "Fund African universities"
+      ],
+      "correct_index": 0,
+      "explanation": "The colony supplied palm oil, groundnut, cocoa and tin, while imports flowed in - a classic colonial trade pattern.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_041",
+      "text": "Colonial governments imposed taxes such as the hut tax mainly to:",
+      "options": [
+        "Compel Africans into the cash economy and wage labour",
+        "Fund independence",
+        "Pay traditional rulers",
+        "Reduce population"
+      ],
+      "correct_index": 0,
+      "explanation": "Tax payable only in colonial currency forced households to grow cash crops and work for wages.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_042",
+      "text": "The Clifford Constitution of 1922 is noted for introducing:",
+      "options": [
+        "Elective representation (the elective principle)",
+        "Regional governments",
+        "A presidential system",
+        "Indirect rule"
+      ],
+      "correct_index": 0,
+      "explanation": "Clifford 1922 created elected majorities for Lagos and Calabar - the start of elected legislature in Nigeria.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_043",
+      "text": "The Macpherson Constitution of 1951 granted Nigeria:",
+      "options": [
+        "Internal self-government through regional governments",
+        "Full independence",
+        "A republican president",
+        "Military rule"
+      ],
+      "correct_index": 0,
+      "explanation": "With regions controlling most affairs under elected Premiers, 1951 was Nigeria's path to internal self-government.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_044",
+      "text": "Nigeria became a republic in:",
+      "options": [
+        "1963",
+        "1957",
+        "1960",
+        "1979"
+      ],
+      "correct_index": 0,
+      "explanation": "The 1963 republican constitution removed the British monarch as head of state; Nnamdi Azikiwe became first President.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_045",
+      "text": "The Nigerian Civil War (1967-1970) was fought between the Federation and:",
+      "options": [
+        "The Republic of Biafra",
+        "Kwara state",
+        "The Sokoto Caliphate",
+        "Niger's Region of the Mid-West"
+      ],
+      "correct_index": 0,
+      "explanation": "After secession in May 1967, war followed, ending in January 1970 with 'no victor, no vanquished'.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_046",
+      "text": "Military rule in Nigeria began with:",
+      "options": [
+        "The coups of January 1966",
+        "The 1963 census riot",
+        "The 1957 independence",
+        "The 1979 election"
+      ],
+      "correct_index": 0,
+      "explanation": "January 1966's first coup and July's counter-coup ended the First Republic and began decades of military rule.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_047",
+      "text": "The June 12, 1993 presidential election is remembered because:",
+      "options": [
+        "It was annulled in a military coup",
+        "It produced a civilian president",
+        "It was the first multiparty election",
+        "It was held peacefully"
+      ],
+      "correct_index": 0,
+      "explanation": "M.K.O. Abiola, declared winner, was denied power by Abacha; June 12 became Democracy Day.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_048",
+      "text": "The Fourth Republic in Nigeria began on:",
+      "options": [
+        "29 May 1999",
+        "27 May 1998",
+        "1 October 1960",
+        "5 June 1993"
+      ],
+      "correct_index": 0,
+      "explanation": "Obasanjo took office on 29 May 1999 under the 1999 constitution, restoring civil rule after five years of transition.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_049",
+      "text": "Nigeria's presidential system means the President:",
+      "options": [
+        "Is head of state and government, elected separately from legislature",
+        "Is chosen by parliament",
+        "Must resign if legislature collapses",
+        "Shares power with a monarch"
+      ],
+      "correct_index": 0,
+      "explanation": "Under the US-style presidential system, the President holds executive power with a fixed mandate.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_050",
+      "text": "The 1954 Constitution is significant because it made Nigeria:",
+      "options": [
+        "A federation",
+        "A republic",
+        "Independent",
+        "A one-party state"
+      ],
+      "correct_index": 0,
+      "explanation": "The 1954 Lyttelton constitution recognized three strong regions plus a federal centre - Nigeria's federal framework.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_051",
+      "text": "Culture is best defined as:",
+      "options": [
+        "The total way of life of a people, learned and shared",
+        "Only traditional dress",
+        "A museum collection",
+        "The government's policy"
+      ],
+      "correct_index": 0,
+      "explanation": "Culture spans knowledge, belief, art, morals, law, custom and habits acquired as members of society.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_052",
+      "text": "Which of the following is NOT usually listed as a cultural universal?",
+      "options": [
+        "Language",
+        "Family/marriage",
+        "Religion/belief",
+        "Democratic elections"
+      ],
+      "correct_index": 3,
+      "explanation": "Universals include language, family, marriage, religion, tools and art; formal democracy is not universal.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_053",
+      "text": "The study of material culture examines:",
+      "options": [
+        "Tools, art, buildings and technology",
+        "Only written records",
+        "Only language",
+        "Only religion"
+      ],
+      "correct_index": 0,
+      "explanation": "Material culture covers physical objects - implements, sculpture, architecture - as carriers of meaning.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_054",
+      "text": "Aso-oke, hand-woven cloth worn at ceremonies, originates from the:",
+      "options": [
+        "Yoruba",
+        "Igbo",
+        "Efik",
+        "Kanuri"
+      ],
+      "correct_index": 0,
+      "explanation": "Aso-oke weaving is a Yoruba craft tradition; the cloth signals status at weddings and ceremonies.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_055",
+      "text": "A key value for national integration in a diverse Nigeria is:",
+      "options": [
+        "Tolerance and respect for difference",
+        "Ethnic loyalty above all",
+        "Religious exclusivity",
+        "Urban bias"
+      ],
+      "correct_index": 0,
+      "explanation": "Integration rests on embracing diversity (unity in diversity) rather than imposing one group's culture.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_056",
+      "text": "Corruption is best defined as:",
+      "options": [
+        "Abuse of entrusted power for private gain",
+        "Honest taxation",
+        "Voting in elections",
+        "Paying wages late"
+      ],
+      "correct_index": 0,
+      "explanation": "Transparency International's definition covers bribery, embezzlement and nepotism as abuse of public trust.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_057",
+      "text": "Civic responsibility in a society includes:",
+      "options": [
+        "Contributing to the common good and obeying just laws",
+        "Avoiding all politics",
+        "Paying only bribes",
+        "Rejecting all authority"
+      ],
+      "correct_index": 0,
+      "explanation": "Citizenship carries duties - voting, paying taxes, community service - not just rights.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_058",
+      "text": "Which factor most drives cultural erosion among today's youth?",
+      "options": [
+        "Uncritical consumption of foreign media and lifestyle",
+        "Listening to elders",
+        "Village festivals",
+        "Apprentice trading"
+      ],
+      "correct_index": 0,
+      "explanation": "Unmediated global media can displace local values, dress and language among young people.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_059",
+      "text": "Oral literature includes all of the following EXCEPT:",
+      "options": [
+        "Myths",
+        "Legends",
+        "Proverbs",
+        "Published novels"
+      ],
+      "correct_index": 3,
+      "explanation": "Oral tradition lives in performance - myths, legends, proverbs, songs - while novels are written literature.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_060",
+      "text": "A sacred narrative explaining the origins of the world or a community, accepted as true by its people, is a:",
+      "options": [
+        "Myth",
+        "Fable",
+        "Legend",
+        "Satire"
+      ],
+      "correct_index": 0,
+      "explanation": "Myths operate on a 'sacred truth' plane, explaining cosmology and ritual, unlike secular fables/legends.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_061",
+      "text": "A short fictional story carrying a moral lesson, often with animals, is a:",
+      "options": [
+        "Fable",
+        "Myth",
+        "Epic",
+        "Chronicle"
+      ],
+      "correct_index": 0,
+      "explanation": "Fables (e.g. the tortoise and the birds) teach ethics through memorable, often animal characters.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_062",
+      "text": "A legend differs from a myth chiefly because a legend:",
+      "options": [
+        "Is set in human history with a kernel of historical fact",
+        "Is always sacred",
+        "Cannot be performed",
+        "Has no characters"
+      ],
+      "correct_index": 0,
+      "explanation": "Legends blend fact and fiction about human heroes/places; myths deal with gods and origins.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_063",
+      "text": "In traditional government, elders chiefly:",
+      "options": [
+        "Interpreted custom and advised the ruler",
+        "Collected taxes for Britain",
+        "Commanded the army alone",
+        "Wrote constitutions"
+      ],
+      "correct_index": 0,
+      "explanation": "Elders were custodians of precedent and wisdom, guiding palaver and judgment.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_064",
+      "text": "The conferring of titles such as Ozo (Igbo) or Otunmu (Yoruba) serves mainly to:",
+      "options": [
+        "Honor achievement and confer social status",
+        "Tax the rich only",
+        "Elect the president",
+        "Replace religion"
+      ],
+      "correct_index": 0,
+      "explanation": "Title-taking is a prestige economy honoring merit, wealth and moral standing.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_065",
+      "text": "Markets in traditional communities functioned mainly as:",
+      "options": [
+        "Economic and social gathering centres",
+        "Military bases only",
+        "Foreign embassies",
+        "Schools"
+      ],
+      "correct_index": 0,
+      "explanation": "Markets were where goods, news, music and social ties met - the hub of community life.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_066",
+      "text": "The pre-colonial economy of the Hausa city-states combined:",
+      "options": [
+        "Agriculture, crafts and long-distance trade",
+        "Only hunting",
+        "Only fishing",
+        "Factory industry"
+      ],
+      "correct_index": 0,
+      "explanation": "Kano, Katsina and Zaria were craft and trade centres linking Sahara and forest routes.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_067",
+      "text": "The great earthworks (walls) of Kano, Zaria and other Hausa cities were built mainly for:",
+      "options": [
+        "Defence and demarcation",
+        "Rain harvesting",
+        "Road building",
+        "Religious rites only"
+      ],
+      "correct_index": 0,
+      "explanation": "The walls (ganuwa) protected cities and controlled access, reflecting pre-colonial state organization.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_068",
+      "text": "The trans-Atlantic slave trade was formally abolished by Britain in:",
+      "options": [
+        "1807",
+        "1833",
+        "1861",
+        "1914"
+      ],
+      "correct_index": 0,
+      "explanation": "The Slave Abolition Act of 1807 ended Britain's trade; emancipation followed in 1834/1838.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_069",
+      "text": "'Liberated Africans' in Nigeria were:",
+      "options": [
+        "Slaves freed by British naval courts from illegal slave dhows",
+        "Voluntary migrants",
+        "Missionary children",
+        "War captives of Biafra"
+      ],
+      "correct_index": 0,
+      "explanation": "After 1807 the Royal Navy's West Africa Squadron intercepted dhows; recaptured Africans were 'liberated' at places like Faji (Badagry) and Fernando Po.",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_070",
+      "text": "The 'legitimate trade' era replaced the slave trade mainly with:",
+      "options": [
+        "Palm oil and palm kernel exports",
+        "Gold exports",
+        "Textile imports",
+        "Opium trade"
+      ],
+      "correct_index": 0,
+      "explanation": "Palm produce from the Delta and mid-belt fed British industry, shifting commerce from people to products.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_071",
+      "text": "Western-style education in colonial Nigeria was first spread mainly by:",
+      "options": [
+        "Christian missions",
+        "The army",
+        "Oil companies",
+        "The NCMM"
+      ],
+      "correct_index": 0,
+      "explanation": "Missionaries (CMS, Catholics, Baptists) opened the first schools; government aid came later (1950s education policy).",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_072",
+      "text": "University College Ibadan, Nigeria's first university, was founded in:",
+      "options": [
+        "1948",
+        "1962",
+        "1970",
+        "1935"
+      ],
+      "correct_index": 0,
+      "explanation": "Founded 1948 as a college of the University of London, it became a full Nigerian university in 1962.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_073",
+      "text": "The Yoruba concept of 'Omoluabi' describes:",
+      "options": [
+        "A person of good character and virtue",
+        "A king's enemy",
+        "A type of drum",
+        "A marriage rite"
+      ],
+      "correct_index": 0,
+      "explanation": "Omoluabi = the ideal person: honest, gentle, hardworking and socially responsible.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_074",
+      "text": "Living traditions such as the New Yam and Durbar festivals are examples of:",
+      "options": [
+        "Intangible cultural heritage",
+        "World Heritage Sites only",
+        "Material culture",
+        "Natural heritage"
+      ],
+      "correct_index": 0,
+      "explanation": "UNESCO's intangible heritage covers practices, performances and festivals passed through communities.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_075",
+      "text": "Nigeria's language policy recommends use of the:",
+      "options": [
+        "Mother tongue in early education",
+        "English exclusively",
+        "Pidgin in courts",
+        "French in schools"
+      ],
+      "correct_index": 0,
+      "explanation": "National policy on language supports mother-tongue-based multilingual education in primary years.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_076",
+      "text": "The three major languages of Nigeria are:",
+      "options": [
+        "Hausa, Yoruba and Igbo",
+        "English, Pidgin and Arabic",
+        "Nupe, Tiv and Ijaw",
+        "Kanuri, Efik and Idoma"
+      ],
+      "correct_index": 0,
+      "explanation": "The three majority languages underpin much national broadcasting and literature alongside English.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_077",
+      "text": "Which of the following is a major barrier to national unity?",
+      "options": [
+        "Tribalism and sectionalism",
+        "Intermarriage",
+        "National youth service",
+        "Common currency"
+      ],
+      "correct_index": 0,
+      "explanation": "Loyalty to ethnicity/region over the nation fuels distrust and weakens integration.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_078",
+      "text": "The Richards Constitution of 1946 is noted for introducing:",
+      "options": [
+        "Regional representative institutions (regional councils)",
+        "A presidential system",
+        "Direct rule in the north",
+        "A republican senate"
+      ],
+      "correct_index": 0,
+      "explanation": "Richards 1946 created regional councils and enlarged the Legislative Council, the first steps toward Nigerian federalism.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_079",
+      "text": "On the Nigerian coat of arms, the black shield is supported by:",
+      "options": [
+        "Two white horses",
+        "Two eagles",
+        "A leopard and an eagle",
+        "Two lions"
+      ],
+      "correct_index": 0,
+      "explanation": "The white horses stand in front of the black shield, the red eagle sits above them, and the wavy pall below represents the Niger and Benue rivers meeting.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_080",
+      "text": "In the Nigerian flag, the colour white symbolizes:",
+      "options": [
+        "Peace",
+        "Agriculture",
+        "Bloodshed",
+        "Wealth"
+      ],
+      "correct_index": 0,
+      "explanation": "Green stands for agriculture and natural wealth; white for unity and peace.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_081",
+      "text": "Nigeria's national anthem is titled:",
+      "options": [
+        "Arise O Compatriots",
+        " Nigeria, Our Beloved",
+        "Flow Naira Flow",
+        "Wake Up Nigeria"
+      ],
+      "correct_index": 0,
+      "explanation": "Arise O Compatriots, adopted in 1978, replaced God Bless Nigeria at independence.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_082",
+      "text": "The kalangu and gunge are traditional chordophones (string/lute instruments) of the:",
+      "options": [
+        "Hausa-Fulani",
+        "Igbo",
+        "Efik",
+        "Edo"
+      ],
+      "correct_index": 0,
+      "explanation": "The kalangu is a Hausa lute and the gunge a single-string fiddle played with a bow; both are classics of northern Nigerian instrumental music.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_083",
+      "text": "The Yoruba talking drum (dundun) is chiefly used to:",
+      "options": [
+        "Mimic speech tones for praise, proverbs and messages",
+        "Pump water",
+        "Grind corn",
+        "Beat time for rowing only"
+      ],
+      "correct_index": 0,
+      "explanation": "Its tensioned cords let it reproduce Yoruba tonal patterns - it 'talks' praise names and warnings.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_084",
+      "text": "Igbo masquerades (mmanwu) represent:",
+      "options": [
+        "Ancestral spirits (alu) honoured by the community",
+        "Foreign invaders",
+        "Tax collectors",
+        "Wild animals only"
+      ],
+      "correct_index": 0,
+      "explanation": "Masquerades embody ancestral and forest spirits; appearing without initiation was a serious taboo.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_085",
+      "text": "In Benin royal art, the leopard commonly symbolized:",
+      "options": [
+        "The Oba's power and authority",
+        "Fertility of soil",
+        "The river gods",
+        "War canoes"
+      ],
+      "correct_index": 0,
+      "explanation": "The leopard, king of beasts, stood for the Oba; leopard societies acted with his authority.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_086",
+      "text": "Tuwo shinkafa and miyan kuka are staples of which cultural zone?",
+      "options": [
+        "Northern Nigeria",
+        "Niger Delta",
+        "Middle Belt only",
+        "South-East"
+      ],
+      "correct_index": 0,
+      "explanation": "Hausa-Fulani northern cuisine centres on tuwo (rice/maize) with soups like miyan kuka.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_087",
+      "text": "Aso-ebi at Nigerian weddings refers to:",
+      "options": [
+        "A uniform fabric worn by family and friends of the couple",
+        "The bride's veil only",
+        "A burial cloth",
+        "A king's robe"
+      ],
+      "correct_index": 0,
+      "explanation": "Aso-ebi ('family cloth') visually binds guests to the family and often funds the event.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_088",
+      "text": "The final, formal stage of traditional Nigerian marriage in which the bride joins the husband's family is:",
+      "options": [
+        "Integration",
+        "Introduction",
+        "Contract",
+        "Engagement"
+      ],
+      "correct_index": 0,
+      "explanation": "Marriage proceeds: proposal (initial inquiry), introduction, negotiation/bride wealth, then integration (public presentation).",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_089",
+      "text": "A matrilineal system traces family descent through:",
+      "options": [
+        "The mother's line",
+        "The father's line",
+        "Both equally",
+        "Adoption only"
+      ],
+      "correct_index": 0,
+      "explanation": "Some Nigerian groups (e.g. parts of the Ijaw and mid-west peoples) are matrilineal; most others are patrilineal.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_090",
+      "text": "In Igbo social structure, the umunna is:",
+      "options": [
+        "A patrilineal kin group",
+        "A title society",
+        "A market union",
+        "A war camp"
+      ],
+      "correct_index": 0,
+      "explanation": "The umunna (sons of a father) land, worship ancestors and support members collectively.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_091",
+      "text": "The rule of law means:",
+      "options": [
+        "Everyone, including the government, is subject to the law",
+        "The strongest makes law",
+        "Laws apply only to citizens",
+        "Rulers above the law"
+      ],
+      "correct_index": 0,
+      "explanation": "Dicey's idea embedded in constitutions: equality before the law and supremacy of law.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_092",
+      "text": "Fundamental human rights in Nigeria's 1999 Constitution are contained in:",
+      "options": [
+        "Chapter IV",
+        "Chapter I",
+        "Chapter XII",
+        "The preamble"
+      ],
+      "correct_index": 0,
+      "explanation": "Chapter IV justiciable rights: life, dignity, liberty, expression, etc.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_093",
+      "text": "Which agency is primarily responsible for economic and financial crimes in Nigeria?",
+      "options": [
+        "EFCC",
+        "FRSC",
+        "NYSC",
+        "NAFDAC"
+      ],
+      "correct_index": 0,
+      "explanation": "The Economic and Financial Crimes Commission probes fraud, money laundering and related offences.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_094",
+      "text": "The ICPC concentrates mainly on:",
+      "options": [
+        "Corruption in the public service",
+        "Traffic management",
+        "Currency design",
+        "Space research"
+      ],
+      "correct_index": 0,
+      "explanation": "The Independent Corrupt Practices Commission prosecutes public-sector corrupt practices.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_095",
+      "text": "The philosophy 'I am because we are' expresses:",
+      "options": [
+        "African communalism",
+        "Capitalist individualism",
+        "Secularism",
+        "Urbanization"
+      ],
+      "correct_index": 0,
+      "explanation": "Communalism (ubuntu in southern Africa) holds personhood and identity to be relational.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_096",
+      "text": "Enculturation is the process by which:",
+      "options": [
+        "An individual learns his or her own culture",
+        "Two cultures merge after contact",
+        "A culture disappears",
+        "Youth reject all values"
+      ],
+      "correct_index": 0,
+      "explanation": "Enculturation = primary socialization into one's culture; acculturation involves contact with another culture.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_097",
+      "text": "Acculturation occurs when:",
+      "options": [
+        "Groups in continuous contact undergo mutual cultural change",
+        "A person is born",
+        "A society isolates itself",
+        "Technology replaces culture"
+      ],
+      "correct_index": 0,
+      "explanation": "Sustained contact (trade, colonialism, media) changes both cultures' patterns.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_098",
+      "text": "Judging another culture by the standards of one's own is called:",
+      "options": [
+        "Ethnocentrism",
+        "Cultural relativism",
+        "Enculturation",
+        "Diffusion"
+      ],
+      "correct_index": 0,
+      "explanation": "Ethnocentrism sees other ways as inferior; relativism interprets practices in their own context.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_099",
+      "text": "Cultural relativism holds that practices should be understood:",
+      "options": [
+        "In the context of their own culture",
+        "By universal western standards",
+        "Only by archaeologists",
+        "As errors"
+      ],
+      "correct_index": 0,
+      "explanation": "Relativism suspends judgment to comprehend meaning within the culture studied.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_100",
+      "text": "A subculture is:",
+      "options": [
+        "A group within a larger culture sharing distinctive values or practices",
+        "A culture without language",
+        "An extinct culture",
+        "A government agency"
+      ],
+      "correct_index": 0,
+      "explanation": "Youth, occupational and regional subcultures coexist with - and draw from - the dominant culture.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_101",
+      "text": "A characteristic of African traditional religion is:",
+      "options": [
+        "Belief in a supreme being, spirits and ancestors",
+        "No concept of God",
+        "Rejection of ritual",
+        "Absence of ethics"
+      ],
+      "correct_index": 0,
+      "explanation": "ATR affirms a distant creator, lesser spirits/deities and active ancestral presence.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_102",
+      "text": "Ancestor veneration in traditional religion involves:",
+      "options": [
+        "Honouring and consulting the living-dead",
+        "Worshipping only the sky god",
+        "Banning relics",
+        "Denying life after death"
+      ],
+      "correct_index": 0,
+      "explanation": "The dead continue as ancestors guarding morality and family welfare; libations invoke them.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_103",
+      "text": "The holy book of Islam and of Christianity are respectively the:",
+      "options": [
+        "Quran and the Bible",
+        "Bible and Quran",
+        "Hadith and Torah",
+        "Vedas and Bible"
+      ],
+      "correct_index": 0,
+      "explanation": "Muslims follow the Quran (and Sunnah); Christians the Bible (OT and NT).",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_104",
+      "text": "The Hijra commemorates:",
+      "options": [
+        "The Prophet's migration from Mecca to Medina",
+        "The revelation of the Quran",
+        "The first fast",
+        "The building of the Kaaba"
+      ],
+      "correct_index": 0,
+      "explanation": "The 622 CE migration marks year one of the Islamic calendar.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_105",
+      "text": "Which of these is one of the Five Pillars of Islam?",
+      "options": [
+        "Fasting during Ramadan",
+        "Confession to a priest",
+        "Monastic vows",
+        "Pilgrimage to Varanasi"
+      ],
+      "correct_index": 0,
+      "explanation": "Shahada, Salah, Zakat, Sawm (Ramadan fast) and Hajj form the pillars.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_106",
+      "text": "Two Christian sacraments/ordinances widely observed are:",
+      "options": [
+        "Baptism and Holy Communion",
+        "Sacrifice and libation",
+        "Circumcision and fasting only",
+        "Pilgrimage and tonsure"
+      ],
+      "correct_index": 0,
+      "explanation": "Baptism and the Eucharist are the sacraments common to most Christian traditions.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_107",
+      "text": "The secular character of the Nigerian state means:",
+      "options": [
+        "No state religion and equal treatment of faiths",
+        "Religion is banned",
+        "One official faith",
+        "Churches run the state"
+      ],
+      "correct_index": 0,
+      "explanation": "The constitution guarantees freedom of religion while the state stays religiously neutral.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_108",
+      "text": "The Kanem-Bornu Empire around Lake Chad is associated with which people?",
+      "options": [
+        "Kanuri",
+        "Tiv",
+        "Ijaw",
+        "Efik"
+      ],
+      "correct_index": 0,
+      "explanation": "Kanem-Bornu, converted early to Islam, centred on Lake Chad and ruled for over a millennium.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_109",
+      "text": "The old Kwararafa confederacy (Jukun) lay along the:",
+      "options": [
+        "Benue River",
+        "Niger Delta creeks",
+        "Sahara",
+        "Atlantic coast"
+      ],
+      "correct_index": 0,
+      "explanation": "Kwararafa's heartland around the Benue (Jukun today) dominated middle-belt trade routes.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_110",
+      "text": "The Tiv of Benue are traditionally celebrated as:",
+      "options": [
+        "Yam farmers",
+        "Desert traders",
+        "Boat builders",
+        "Goldsmiths"
+      ],
+      "correct_index": 0,
+      "explanation": "Tiv agriculture centres on yams; yam festivals mark their cultural calendar.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_111",
+      "text": "Herbert Macaulay is remembered in Nigeria as a pioneer of:",
+      "options": [
+        "Nationalist politics",
+        "Railway engineering",
+        "Medical missions",
+        "Football"
+      ],
+      "correct_index": 0,
+      "explanation": "Macaulay led early nationalism (NCNC 1944, Nigerian National Democratic Party earlier) and fought colonial abuses.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_112",
+      "text": "The Action Group (1951) was led by:",
+      "options": [
+        "Obafemi Awolowo",
+        "Ahmadu Bello",
+        "Nnamdi Azikiwe",
+        "Tafawa Balewa"
+      ],
+      "correct_index": 0,
+      "explanation": "Awolowo's AG pushed regionalism, education free-for-all and western-style government in the West.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_113",
+      "text": "The Northern People's Congress (NPC) in First Republic politics was dominated by:",
+      "options": [
+        "Emirate and northern elites",
+        "Delta chiefs",
+        "Market women of Lagos",
+        "University students"
+      ],
+      "correct_index": 0,
+      "explanation": "The NPC, with Ahmadu Bello and the emirs, anchored the power of the north.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_114",
+      "text": "Regionalism in the First Republic meant that political parties were mainly:",
+      "options": [
+        "Based on broad ethnic-regional support",
+        "National in membership",
+        "Military-backed only",
+        "One-party only"
+      ],
+      "correct_index": 0,
+      "explanation": "NCNC (east/mid-west mix), AG (west), NPC (north) made ethnic geography decisive.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_115",
+      "text": "The census crises of the early 1960s revolved around struggles over:",
+      "options": [
+        "Counting populations for political representation",
+        "Counting cattle",
+        "Land measurement for farming",
+        "Electoral college sizes only"
+      ],
+      "correct_index": 0,
+      "explanation": "Who was counted - and where migrants stood - changed regional power and representation.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_116",
+      "text": "The Prime Minister at Nigeria's independence in 1960 was:",
+      "options": [
+        "Tafawa Balewa",
+        "Azikiwe",
+        "Awolowo",
+        "Ironsi"
+      ],
+      "correct_index": 0,
+      "explanation": "Sir Abubakar Tafawa Balewa led the federation government until 1966.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_117",
+      "text": "The first military head of state of Nigeria was:",
+      "options": [
+        "Johnson Aguiyi-Ironsi",
+        "Yakubu Gowon",
+        "Murtala Mohammed",
+        "Sani Abacha"
+      ],
+      "correct_index": 0,
+      "explanation": "Ironsi took power after January 1966; his July counter-coup and death ended the First Republic's last phase.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_118",
+      "text": "The 1979 Constitution ushered in:",
+      "options": [
+        "The Second Republic",
+        "The First Republic",
+        "Military rule",
+        "A confederation"
+      ],
+      "correct_index": 0,
+      "explanation": "It introduced a presidential system and a new two-party structure, ending the Second Republic's civilian rule in 1983.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_119",
+      "text": "The Second Republic ended in:",
+      "options": [
+        "Decent 31 December 1983",
+        "1985",
+        "1993",
+        "1999"
+      ],
+      "correct_index": 0,
+      "explanation": "A palace coup in December 1983 (Buhari) ended the Shagari civilian administration.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_120",
+      "text": "The 1976 local government reform is important because it:",
+      "options": [
+        "Standardized local governments as a third tier under states",
+        "Abolished local governments",
+        "Gave LGs federal funding directly",
+        "Created states"
+      ],
+      "correct_index": 0,
+      "explanation": "The reform unified hundreds ofLGs into recognizable councils and placed them squarely in state systems.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_121",
+      "text": "Native Authority courts under colonial rule administered:",
+      "options": [
+        "Customary and Islamic law",
+        "Only English common law",
+        "Only military law",
+        "International law"
+      ],
+      "correct_index": 0,
+      "explanation": "Indirect rule kept customary/Islamic courts for locals, subject to colonial oversight.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_122",
+      "text": "Warrant chiefs were:",
+      "options": [
+        "Traditional rulers granted colonial authority and salary",
+        "Elected village heads",
+        "British magistrates",
+        "Mission teachers"
+      ],
+      "correct_index": 0,
+      "explanation": "Warrant chiefs - often autocrats - depended on the Resident, distorting traditional checks.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_123",
+      "text": "A major criticism of indirect rule was that it:",
+      "options": [
+        "Strengthened autocratic chiefs and froze evolving institutions",
+        "Too quickly created democracy",
+        "Abolished chieftaincy",
+        "Ended native courts"
+      ],
+      "correct_index": 0,
+      "explanation": "By ruling through 'authoritative traditionalists', colonialism hardened flexible institutions.",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_124",
+      "text": "Which crop became a major colonial cash crop in western Nigeria?",
+      "options": [
+        "Cocoa",
+        "Tea",
+        "Coffee only",
+        "Rubber only"
+      ],
+      "correct_index": 0,
+      "explanation": "Cocoa (from the 1880s) transformed Egaland/Oyo farming and export trade.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_125",
+      "text": "Colonial railways, e.g. Lagos-Kano, were built mainly to:",
+      "options": [
+        "Move export commodities and imperial administration",
+        "Tourism",
+        "Local commuter needs only",
+        "Irrigation"
+      ],
+      "correct_index": 0,
+      "explanation": "Railways tied hinterlands to ports for palm oil, groundnut, cocoa and minerals.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_126",
+      "text": "Early trade unions in colonial Nigeria were formed mainly by:",
+      "options": [
+        "Educated workers, clerks and artisans",
+        "Farmers only",
+        "Chiefs only",
+        "Foreign investors"
+      ],
+      "correct_index": 0,
+      "explanation": "Early unions formed among wage workers - clerks, artisans, railway and mine labourers - who faced low pay and poor conditions.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_127",
+      "text": "The Nigerian Youth Movement (NYM, 1936) was:",
+      "options": [
+        "An early multi-ethnic nationalist association",
+        "A trade guild",
+        "A military unit",
+        "A church group"
+      ],
+      "correct_index": 0,
+      "explanation": "The NYM voiced educated youth demands and fed into later party politics.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_128",
+      "text": "Which value is most directly threatened by tribalism?",
+      "options": [
+        "Fair opportunity and social trust",
+        "Language preservation",
+        "Family loyalty",
+        "Musical creativity"
+      ],
+      "correct_index": 0,
+      "explanation": "Sectionalism distorts hiring, contracts and cooperation, eroding trust in the national project.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_129",
+      "text": "Which of the following best preserves oral heritage?",
+      "options": [
+        "Recording elders, festivals and performances",
+        "Burning archives",
+        "Banning old songs",
+        "Ignoring youth"
+      ],
+      "correct_index": 0,
+      "explanation": "Archiving recordings and texts keeps oral tradition accessible to research and schools.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_130",
+      "text": "The main danger of losing oral tradition is:",
+      "options": [
+        "Loss of historical memory and identity",
+        "More museums",
+        "Higher literacy",
+        "Cheaper technology"
+      ],
+      "correct_index": 0,
+      "explanation": "When elders die with unrecorded libraries, whole histories vanish.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_131",
+      "text": "Which profession studies folktales, songs and rituals as heritage?",
+      "options": [
+        "Folklorists/ethnomusicologists",
+        "Agronomists",
+        "Cardiologists",
+        "Surveyors"
+      ],
+      "correct_index": 0,
+      "explanation": "Folklorists collect narrative art; ethnomusicologists document music and dance traditions.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_132",
+      "text": "Sustainable heritage management means using heritage in ways that:",
+      "options": [
+        "Meet present needs without destroying future ones",
+        "Maximize short-term profit",
+        "Ban all tourism",
+        "Sell monuments abroad"
+      ],
+      "correct_index": 0,
+      "explanation": "Sustainability balances preservation, livelihoods and education.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_133",
+      "text": "The green-white-green flag was first flown on:",
+      "options": [
+        "1 October 1960",
+        "1 October 1963",
+        "27 May 1957",
+        "29 May 1999"
+      ],
+      "correct_index": 0,
+      "explanation": "Independence Day 1960 saw the flag's first official hoisting across the federation.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_134",
+      "text": "The 'one Nigeria' ideal emphasizes:",
+      "options": [
+        "Shared citizenship despite diversity",
+        "One tribe's dominance",
+        "One language only",
+        "One religion"
+      ],
+      "correct_index": 0,
+      "explanation": "Integration rhetoric insists diversity plus unity - 'unity in diversity'.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_135",
+      "text": "Which behaviour supports cultural preservation in school?",
+      "options": [
+        "Learning and performing local languages and dances",
+        "Mocking local dress",
+        "Banning folk songs",
+        "Only importing media"
+      ],
+      "correct_index": 0,
+      "explanation": "School cultural clubs and language classes keep traditions alive for new generations.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_136",
+      "text": "Globalization can benefit culture when it:",
+      "options": [
+        "Creates platforms for local art to reach wider audiences",
+        "Erases all local styles",
+        "Censors elders",
+        "Stops translation"
+      ],
+      "correct_index": 0,
+      "explanation": "Digital platforms let Nigerian music, film (Nollywood) and fashion travel - a two-edged sword.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_137",
+      "text": "African oral tradition is preserved and transmitted mainly through:",
+      "options": [
+        "Praise names, proverbs, songs and stories",
+        "Government archives",
+        "University curricula",
+        "Printing presses"
+      ],
+      "correct_index": 0,
+      "explanation": "Griots, elders and performers carry history, morals and genealogy in memory-based forms.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_138",
+      "text": "Which of the following is a function of proverbs in African society?",
+      "options": [
+        "Teaching morals and settling disputes",
+        "Recording land titles",
+        "Dating events",
+        "Electing kings"
+      ],
+      "correct_index": 0,
+      "explanation": "Proverbs condense communal wisdom and are deployed in councils, courts and counselling.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_139",
+      "text": "Which factor most accelerated the growth of Nigerian nationalism in the 1940s?",
+      "options": [
+        "WWII service, education and press exposure",
+        "The discovery of oil in the east",
+        "The cold war",
+        "Radio free-for-all"
+      ],
+      "correct_index": 0,
+      "explanation": "Veterans, graduates and a bold new press (e.g. the Nigerian Daily Times, 1941) politicised expectations of self-government.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_140",
+      "text": "The 1957 Macpherson Constitution created:",
+      "options": [
+        "A federation with regional governments",
+        "A unitary state",
+        "A military council",
+        "A confederation of colonies"
+      ],
+      "correct_index": 0,
+      "explanation": "It named Nigeria a federation and deepened regional asymmetry ahead of independence.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_141",
+      "text": "Which event ended the First Republic?",
+      "options": [
+        "The January 1966 coup",
+        "The 1962 census",
+        "The Aburi accord",
+        "The 1963 census"
+      ],
+      "correct_index": 0,
+      "explanation": "A coup in January 1966, followed by a counter-coup in July, overthrew civilian rule.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_142",
+      "text": "The Aburi Accord of January 1964 was an attempt to resolve:",
+      "options": [
+        "Regional fears and constitutional crisis after the western election",
+        "Census counting",
+        "Flag design",
+        "Local government creation"
+      ],
+      "correct_index": 0,
+      "explanation": "Heads of region and federal military governors met at Aburi to defuse the crisis after the western election violence.",
+      "difficulty": 3
+    },
+    {
+      "id": "gst102_143",
+      "text": "Federal character in Nigeria's constitution is shown by:",
+      "options": [
+        "The division of powers between federal, state and local tiers",
+        "One all-powerful region",
+        "Military appointment of all judges",
+        "A single national party"
+      ],
+      "correct_index": 0,
+      "explanation": "Lists in the constitution (exclusive, concurrent, residual) mark out the federation's tiers.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_144",
+      "text": "The NYSC was created in 1973 mainly to:",
+      "options": [
+        "Promote national unity by posting graduates across the country",
+        "Train soldiers",
+        "Run elections",
+        "Build roads"
+      ],
+      "correct_index": 0,
+      "explanation": "Created after the civil war, one-year national service posts graduates in states they did not attend school.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_145",
+      "text": "Which of these is a responsibility of citizens under the 1999 Constitution's Fundamental Objectives?",
+      "options": [
+        "Defend the sovereignty and territorial integrity of Nigeria",
+        "Pay taxes only abroad",
+        "Avoid all elections",
+        "Serve in any army"
+      ],
+      "correct_index": 0,
+      "explanation": "Chapter II duties include respecting others' rights and defending Nigeria's integrity.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_146",
+      "text": "A pressure group differs from a political party because a pressure group:",
+      "options": [
+        "Seeks to influence policy without contesting elections",
+        "Fields candidates for office",
+        "Runs the government",
+        "Is always military"
+      ],
+      "correct_index": 0,
+      "explanation": "Parties seek power; pressure groups push agendas from outside.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_147",
+      "text": "The most reliable way to verify a historical claim about colonial Nigeria is to:",
+      "options": [
+        "Cross-check multiple primary sources",
+        "Trust social media posts",
+        "Rely on one memoir",
+        "Use only film dramas"
+      ],
+      "correct_index": 0,
+      "explanation": "Source criticism - corroboration across archives, oral testimony and studies - underpins historical method.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_148",
+      "text": "Heritage sites like the Sukur cultural landscape are protected in Nigeria by:",
+      "options": [
+        "The National Commission for Museums and Monuments",
+        "The CBN",
+        "NCC",
+        "FRSC"
+      ],
+      "correct_index": 0,
+      "explanation": "The National Commission for Museums and Monuments designates and manages national monuments; the Sukur cultural landscape was also inscribed on the UNESCO World Heritage List in 1999.",
+      "difficulty": 2
+    },
+    {
+      "id": "gst102_149",
+      "text": "Which of the following shows cultural diffusion?",
+      "options": [
+        "Jollof rice and Bollywood both crossing borders",
+        "A language going extinct",
+        "A ritual dying out",
+        "Isolation of a village"
+      ],
+      "correct_index": 0,
+      "explanation": "Diffusion is the spread of cultural elements across societies; jollof's regional fame is diffusion in action.",
+      "difficulty": 1
+    },
+    {
+      "id": "gst102_150",
+      "text": "The best student-level action to promote national integration is:",
+      "options": [
+        "Learning basic greetings in other Nigerian languages",
+        "Refusing to speak with 'tribal' classmates",
+        "Only following one culture's food",
+        "Avoiding national events"
+      ],
+      "correct_index": 0,
+      "explanation": "Everyday cross-cultural contact builds the trust a federation needs.",
+      "difficulty": 1
     }
   ]
 }
