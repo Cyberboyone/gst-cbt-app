@@ -107,7 +107,7 @@ class AppConstants {
   static const int examMaxQuestions = 50;
 
   // App Metadata
-  static const String appVersion = '1.0.3';
+  static const String appVersion = '1.0.4';
   static const String appName = 'FUK CBT APP';
   static const String contactPhone = '08145455720';
   static const String contactPhoneIntl = '+2348145455720';
