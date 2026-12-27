@@ -3,7 +3,6 @@ import 'package:provider/provider.dart';
 import '../config/theme.dart';
 import '../config/constants.dart';
 import '../providers/profile_provider.dart';
-import '../widgets/powered_by_footer.dart';
 
 class ShopScreen extends StatelessWidget {
   const ShopScreen({super.key});
@@ -133,7 +132,6 @@ class ShopScreen extends StatelessWidget {
                 ],
               ),
             ),
-            const PoweredByFooter(),
           ],
         ),
       ),

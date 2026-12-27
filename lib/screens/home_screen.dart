@@ -14,7 +14,6 @@ import '../widgets/progress_ring.dart';
 import '../widgets/streak_card.dart';
 import '../widgets/course_card.dart';
 import '../widgets/nav_bar.dart';
-import '../widgets/powered_by_footer.dart';
 
 import 'leaderboard_screen.dart';
 
@@ -427,7 +426,6 @@ class _HomeTab extends StatelessWidget {
 
               ..._buildCourseListWithBanners(context, courseProvider, filteredCourses),
 
-              const PoweredByFooter(),
             ],
           ),
         ),
@@ -741,7 +739,6 @@ class _PracticeTab extends StatelessWidget {
               ),
             ),
 
-            const PoweredByFooter(),
           ],
         ),
       ),
