@@ -32,7 +32,6 @@ Follow this style throughout — reference: soft pastel rounded cards, circular 
 - Typography: bold large headline + light body text
 - Primary CTA: floating circular arrow button, consistent across cards
 - Header pattern: greeting + avatar + notification bell + progress bar (home screen)
-- Footer: "Powered by Siyayya.com" on Home and About screens
 
 ## Full Feature Set (build all at once)
 
@@ -56,11 +55,10 @@ Follow this style throughout — reference: soft pastel rounded cards, circular 
 
 **Ads**: banner ads on non-quiz screens only — never during an active practice or exam question; rewarded video ads ("catch ads") unlock hints, streak-freeze, or offline material packs; one-time IAP option to remove ads entirely.
 
-**About Page**: app purpose, version number, Siyayya branding, feedback/contact link.
+**About Page**: app purpose, version number, feedback/contact link.
 
 **Contextual Pop-ups**: first-time tooltips (dismiss-once), streak-about-to-break warning (max once per day), low-data-mode suggestion before large downloads.
 
-**Footer**: "Powered by Siyayya.com" on Home and About.
 
 ## Data Model
 

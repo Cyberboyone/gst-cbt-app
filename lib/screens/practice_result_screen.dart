@@ -13,7 +13,6 @@ import '../providers/course_provider.dart';
 import '../providers/quiz_provider.dart';
 import '../providers/settings_provider.dart';
 import '../widgets/progress_ring.dart';
-import '../widgets/powered_by_footer.dart';
 import '../widgets/confetti_animation.dart';
 
 class PracticeResultScreen extends StatefulWidget {
@@ -119,8 +118,6 @@ class _PracticeResultScreenState extends State<PracticeResultScreen> with Single
                   crossAxisAlignment: pw.CrossAxisAlignment.start,
                   children: [
                     pw.Text('FUK CBT APP - Practice Result', style: pw.TextStyle(fontWeight: pw.FontWeight.bold, fontSize: 20, color: PdfColors.indigo700)),
-                    pw.SizedBox(height: 4),
-                    pw.Text('Powered by Siyayya.com', style: pw.TextStyle(fontSize: 10, color: PdfColors.grey600)),
                   ],
                 ),
                 pw.Column(
@@ -482,7 +479,6 @@ class _PracticeResultScreenState extends State<PracticeResultScreen> with Single
               ],
             ),
 
-            const PoweredByFooter(),
           ],
         ),
           ],

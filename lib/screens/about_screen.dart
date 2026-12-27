@@ -2,7 +2,6 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import '../config/theme.dart';
 import '../config/constants.dart';
-import '../widgets/powered_by_footer.dart';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
@@ -75,17 +74,6 @@ class AboutScreen extends StatelessWidget {
             const SizedBox(height: 24.0),
 
             const Text(
-              'About Siyayya',
-              style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.primary, fontSize: 15.0),
-            ),
-            const SizedBox(height: 8.0),
-            Text(
-              'Siyayya.com is your campus marketplace — a platform to buy, sell, and discover products and services across Nigerian university campuses.',
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 13.0, height: 1.45),
-            ),
-            const SizedBox(height: 24.0),
-
-            const Text(
               'Support & Feedback',
               style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.primary, fontSize: 15.0),
             ),
@@ -93,11 +81,6 @@ class AboutScreen extends StatelessWidget {
             Text(
               'Encountered a bug or have questions/suggestions? Please reach out to us:',
               style: TextStyle(color: AppColors.textSecondary, fontSize: 13.0, height: 1.4),
-            ),
-            const SizedBox(height: 8.0),
-            Text(
-              AppConstants.contactEmail,
-              style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.accent, fontSize: 14.0),
             ),
             const SizedBox(height: 8.0),
             GestureDetector(
@@ -122,7 +105,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
             
-            const PoweredByFooter(),
           ],
         ),
       ),

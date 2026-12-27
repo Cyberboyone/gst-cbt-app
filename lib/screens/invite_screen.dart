@@ -6,7 +6,6 @@ import '../config/theme.dart';
 import '../config/constants.dart';
 import '../providers/profile_provider.dart';
 import '../services/hive_service.dart';
-import '../widgets/powered_by_footer.dart';
 
 class InviteScreen extends StatefulWidget {
   const InviteScreen({super.key});
@@ -259,7 +258,6 @@ class _InviteScreenState extends State<InviteScreen> {
               const SizedBox(height: 24.0),
             ],
 
-            const PoweredByFooter(),
           ],
         ),
       ),

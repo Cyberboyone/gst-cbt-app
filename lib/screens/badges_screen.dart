@@ -3,7 +3,6 @@ import 'package:provider/provider.dart';
 import '../config/theme.dart';
 import '../config/constants.dart';
 import '../providers/profile_provider.dart';
-import '../widgets/powered_by_footer.dart';
 
 class BadgesScreen extends StatelessWidget {
   const BadgesScreen({super.key});
@@ -106,7 +105,6 @@ class BadgesScreen extends StatelessWidget {
                 ),
               );
             }),
-            const PoweredByFooter(),
           ],
         ),
       ),

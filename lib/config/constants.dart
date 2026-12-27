@@ -109,11 +109,8 @@ class AppConstants {
   // App Metadata
   static const String appVersion = '1.0.3';
   static const String appName = 'FUK CBT APP';
-  static const String poweredBy = 'Powered by Siyayya.com';
-  static const String contactEmail = 'support@siyayya.com';
   static const String contactPhone = '08145455720';
   static const String contactPhoneIntl = '+2348145455720';
-  static const String webUrl = 'https://siyayya.com';
 
   // --- AdMob ---
   static const String admobAppId = 'ca-app-pub-9529770421530115~5491366918';

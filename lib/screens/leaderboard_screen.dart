@@ -5,7 +5,6 @@ import '../config/constants.dart';
 import '../providers/profile_provider.dart';
 import '../providers/course_provider.dart';
 import '../models/profile.dart';
-import '../widgets/powered_by_footer.dart';
 
 class LeaderboardScreen extends StatelessWidget {
   final bool isEmbedded;
@@ -156,7 +155,6 @@ class LeaderboardScreen extends StatelessWidget {
           ),
         ),
 
-        const PoweredByFooter(),
       ],
     );
 
