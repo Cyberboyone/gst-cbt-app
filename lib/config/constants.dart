@@ -107,10 +107,12 @@ class AppConstants {
   static const int examMaxQuestions = 50;
 
   // App Metadata
-  static const String appVersion = '1.0.4';
+  static const String appVersion = '1.0.5';
   static const String appName = 'FUK CBT APP';
   static const String contactPhone = '08145455720';
   static const String contactPhoneIntl = '+2348145455720';
+  static const String privacyPolicyUrl =
+      'https://cyberboyone.github.io/gst-cbt-app/privacy-policy.html';
 
   // --- AdMob ---
   static const String admobAppId = 'ca-app-pub-9529770421530115~5491366918';
