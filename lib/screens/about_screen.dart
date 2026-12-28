@@ -104,7 +104,29 @@ class AboutScreen extends StatelessWidget {
                 ],
               ),
             ),
-            
+            const SizedBox(height: 12.0),
+            GestureDetector(
+              onTap: () async {
+                final uri = Uri.parse(AppConstants.privacyPolicyUrl);
+                final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
+                if (!launched && context.mounted) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(content: Text('Could not open the Privacy Policy')),
+                  );
+                }
+              },
+              child: Row(
+                children: [
+                  const Icon(Icons.privacy_tip_outlined, size: 16.0, color: AppColors.accent),
+                  const SizedBox(width: 6.0),
+                  Text(
+                    'Privacy Policy',
+                    style: const TextStyle(fontWeight: FontWeight.bold, color: AppColors.accent, fontSize: 14.0),
+                  ),
+                ],
+              ),
+            ),
+
           ],
         ),
       ),
